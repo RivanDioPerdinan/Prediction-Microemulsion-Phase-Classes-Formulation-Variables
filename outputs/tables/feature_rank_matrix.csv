@@ -1,0 +1,8 @@
+feature,Mutual Information,LinearSVC-L1,LinearSVC-L2,SHAP Rank 1 (DecisionTree + scaling + SMOTE),"SHAP Rank 2 (Baseline SVM-linear (no scaling, with SMOTE))","SHAP Rank 3 (Baseline SVM-linear (no scaling, no SMOTE))"
+Surfactant (HLB),1.0,3.0,3.0,1.0,1.0,1.0
+Co-Surfactant (Ratio),2.0,1.0,1.0,2.0,2.0,2.0
+Surfactant Amount (g),3.0,2.0,2.0,5.0,6.0,5.0
+Oil Amount (g),4.0,7.0,7.0,6.0,5.0,6.0
+Water Phase Amount (g),5.0,6.0,6.0,7.0,7.0,7.0
+Oil (mPa.s),6.0,4.0,4.0,3.0,4.0,3.0
+Water-phase potential (V),7.0,5.0,5.0,4.0,3.0,4.0

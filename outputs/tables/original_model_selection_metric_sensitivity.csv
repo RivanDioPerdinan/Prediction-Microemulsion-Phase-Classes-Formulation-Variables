@@ -1,0 +1,4 @@
+selection_metric,highest_mean_model,highest_mean_value,scope
+accuracy,DecisionTree + scaling + SMOTE,0.9085227272727273,original_nine_configurations_training_only
+macro_f1,DecisionTree + scaling + SMOTE,0.885326158515013,original_nine_configurations_training_only
+balanced_accuracy,DecisionTree + scaling + SMOTE,0.874058229352347,original_nine_configurations_training_only

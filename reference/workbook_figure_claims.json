@@ -1,0 +1,256 @@
+{
+  "source_name": "grafik prediksi kelas fasa 19092026.xlsx",
+  "source_sha256": "677ebbcb3136c7ab6c263888d28fa71ac326d9edfcee43ff012cfd9a6b7a1c5f",
+  "figure2": [
+    {
+      "model": "DecisionTree + scaling + SMOTE",
+      "accuracy_mean": 0.9085,
+      "accuracy_std": 0.0479
+    },
+    {
+      "model": "Baseline SVM-linear (no scaling, with SMOTE)",
+      "accuracy_mean": 0.7504,
+      "accuracy_std": 0.0429
+    },
+    {
+      "model": "Baseline SVM-linear (no scaling, no SMOTE)",
+      "accuracy_mean": 0.7441,
+      "accuracy_std": 0.0782
+    },
+    {
+      "model": "SVM-linear + scaling + SMOTE",
+      "accuracy_mean": 0.7259,
+      "accuracy_std": 0.076
+    },
+    {
+      "model": "KNN + scaling + SMOTE",
+      "accuracy_mean": 0.7256,
+      "accuracy_std": 0.0774
+    },
+    {
+      "model": "SVM-poly + scaling + SMOTE",
+      "accuracy_mean": 0.7197,
+      "accuracy_std": 0.0485
+    },
+    {
+      "model": "SVM-rbf + scaling + SMOTE",
+      "accuracy_mean": 0.714,
+      "accuracy_std": 0.0677
+    },
+    {
+      "model": "GaussianNB + scaling + SMOTE",
+      "accuracy_mean": 0.6835,
+      "accuracy_std": 0.0707
+    },
+    {
+      "model": "SVM-sigmoid + scaling + SMOTE",
+      "accuracy_mean": 0.6712,
+      "accuracy_std": 0.1065
+    }
+  ],
+  "figure4": [
+    {
+      "file": "feature_importance_mutual_information.csv",
+      "values": [
+        {
+          "feature": "Surfactant (HLB)",
+          "score": 0.510298194586158
+        },
+        {
+          "feature": "Co-Surfactant (Ratio)",
+          "score": 0.379027062931786
+        },
+        {
+          "feature": "Surfactant Amount (g)",
+          "score": 0.334684210586899
+        },
+        {
+          "feature": "Oil Amount (g)",
+          "score": 0.246737855950167
+        },
+        {
+          "feature": "Water Phase Amount (g)",
+          "score": 0.228267901352935
+        },
+        {
+          "feature": "Oil (mPa.s)",
+          "score": 0.1951363739374
+        },
+        {
+          "feature": "Water-phase potential (V)",
+          "score": 0.114051060999161
+        }
+      ]
+    },
+    {
+      "file": "feature_importance_linearsvc_l1.csv",
+      "values": [
+        {
+          "feature": "Co-Surfactant (Ratio)",
+          "score": 0.813823689470302
+        },
+        {
+          "feature": "Surfactant Amount (g)",
+          "score": 0.414479224761249
+        },
+        {
+          "feature": "Surfactant (HLB)",
+          "score": 0.348811871196411
+        },
+        {
+          "feature": "Oil (mPa.s)",
+          "score": 0.279078175688778
+        },
+        {
+          "feature": "Water-phase potential (V)",
+          "score": 0.234808249763582
+        },
+        {
+          "feature": "Water Phase Amount (g)",
+          "score": 0.058143952867704
+        },
+        {
+          "feature": "Oil Amount (g)",
+          "score": 0.0379805755575599
+        }
+      ]
+    },
+    {
+      "file": "feature_importance_linearsvc_l2.csv",
+      "values": [
+        {
+          "feature": "Co-Surfactant (Ratio)",
+          "score": 0.826871080966983
+        },
+        {
+          "feature": "Surfactant Amount (g)",
+          "score": 0.437382052029053
+        },
+        {
+          "feature": "Surfactant (HLB)",
+          "score": 0.355939991430907
+        },
+        {
+          "feature": "Oil (mPa.s)",
+          "score": 0.290408935992337
+        },
+        {
+          "feature": "Water-phase potential (V)",
+          "score": 0.241745130791598
+        },
+        {
+          "feature": "Water Phase Amount (g)",
+          "score": 0.062730940147868
+        },
+        {
+          "feature": "Oil Amount (g)",
+          "score": 0.0423747087390101
+        }
+      ]
+    },
+    {
+      "file": "feature_importance_shap_rank_1_decisiontree_plus_scaling_plus_smote.csv",
+      "values": [
+        {
+          "feature": "Surfactant (HLB)",
+          "score": 0.202284220274109
+        },
+        {
+          "feature": "Co-Surfactant (Ratio)",
+          "score": 0.188847616731903
+        },
+        {
+          "feature": "Oil (mPa.s)",
+          "score": 0.0809365866733101
+        },
+        {
+          "feature": "Water-phase potential (V)",
+          "score": 0.0638808664023481
+        },
+        {
+          "feature": "Surfactant Amount (g)",
+          "score": 0.0128075825339462
+        },
+        {
+          "feature": "Oil Amount (g)",
+          "score": 0.00279333196581933
+        },
+        {
+          "feature": "Water Phase Amount (g)",
+          "score": 0
+        }
+      ]
+    },
+    {
+      "file": "feature_importance_shap_rank_2_baseline_svm_linear_no_scaling_with_smote.csv",
+      "values": [
+        {
+          "feature": "Surfactant (HLB)",
+          "score": 0.161550227809178
+        },
+        {
+          "feature": "Co-Surfactant (Ratio)",
+          "score": 0.0988043272638738
+        },
+        {
+          "feature": "Water-phase potential (V)",
+          "score": 0.0688060879983048
+        },
+        {
+          "feature": "Oil (mPa.s)",
+          "score": 0.0487216096210164
+        },
+        {
+          "feature": "Oil Amount (g)",
+          "score": 0.0211066044110234
+        },
+        {
+          "feature": "Surfactant Amount (g)",
+          "score": 0.0166612507476779
+        },
+        {
+          "feature": "Water Phase Amount (g)",
+          "score": 0.00111221307283174
+        }
+      ]
+    },
+    {
+      "file": "feature_importance_shap_rank_3_baseline_svm_linear_no_scaling_no_smote.csv",
+      "values": [
+        {
+          "feature": "Surfactant (HLB)",
+          "score": 0.110854543170711
+        },
+        {
+          "feature": "Co-Surfactant (Ratio)",
+          "score": 0.0925141989057681
+        },
+        {
+          "feature": "Oil (mPa.s)",
+          "score": 0.0629014161781487
+        },
+        {
+          "feature": "Water-phase potential (V)",
+          "score": 0.0389662792403229
+        },
+        {
+          "feature": "Surfactant Amount (g)",
+          "score": 0.0250889402169944
+        },
+        {
+          "feature": "Oil Amount (g)",
+          "score": 0.0129023883507375
+        },
+        {
+          "feature": "Water Phase Amount (g)",
+          "score": 0.00144123993405686
+        }
+      ]
+    }
+  ],
+  "legacy_tabs": [
+    "Full Feature Model Performance",
+    "Sheet1"
+  ],
+  "legacy_notice": "These tabs contain earlier results; Fig 2 and Fig 4 agree with the revised workflow and are the reference for comparison."
+}

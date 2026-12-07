@@ -1,0 +1,31 @@
+SMOTE REVIEWER-RESPONSE NUMBERS AND TEXT
+========================================
+
+Evaluation protocol: one stratified 5-fold cross-validation run (5 validation results per configuration) on the training set only; no CV repeats were used.
+Average class distribution in the CV training folds before SMOTE: 68.0 Phase 1, 42.4 Phase 2, and 20.8 Phase 3.
+Average class distribution after fold-specific SMOTE: 68.0 samples for each class.
+
+Matched SVM-linear comparison (no scaling in either condition):
+Without SMOTE (control baseline): CV accuracy = 0.7441 ± 0.0782; CV macro F1 = 0.7194 ± 0.0629; hold-out accuracy = 0.7857; hold-out macro F1 = 0.7087.
+With SMOTE: CV accuracy = 0.7504 ± 0.0429; CV macro F1 = 0.7263 ± 0.0377; hold-out accuracy = 0.7381; hold-out macro F1 = 0.6638.
+
+Feature ranges after fold-specific SMOTE in the two actual SMOTE spaces (scaled results are inverse-transformed to original units):
+no_scaling_then_smote:
+- Oil (mPa.s): post-SMOTE 3.7 to 247; synthetic-only 3.78357 to 247.
+- Oil Amount (g): post-SMOTE 7.25 to 8.85; synthetic-only 7.25 to 8.85.
+- Surfactant (HLB): post-SMOTE 4.3 to 19.8; synthetic-only 4.40219 to 19.8.
+- Surfactant Amount (g): post-SMOTE 1.625 to 3.75; synthetic-only 1.625 to 3.75.
+- Water-phase potential (V): post-SMOTE -0.44 to 0.456; synthetic-only -0.44 to 0.456.
+- Water Phase Amount (g): post-SMOTE 0.6 to 0.8; synthetic-only 0.6 to 0.8.
+- Co-Surfactant (Ratio): post-SMOTE 0 to 2; synthetic-only 0 to 2.
+standard_scaler_then_smote_inverse_transformed:
+- Oil (mPa.s): post-SMOTE 3.7 to 247; synthetic-only 3.78357 to 247.
+- Oil Amount (g): post-SMOTE 7.25 to 8.85; synthetic-only 7.25 to 8.85.
+- Surfactant (HLB): post-SMOTE 4.3 to 19.8; synthetic-only 4.3 to 19.8.
+- Surfactant Amount (g): post-SMOTE 1.625 to 3.75; synthetic-only 1.625 to 3.75.
+- Water-phase potential (V): post-SMOTE -0.44 to 0.456; synthetic-only -0.44 to 0.456.
+- Water Phase Amount (g): post-SMOTE 0.6 to 0.8; synthetic-only 0.6 to 0.8.
+- Co-Surfactant (Ratio): post-SMOTE 0 to 2; synthetic-only 0 to 1.99607.
+
+Across the 5 CV training folds, the two audited SMOTE pipelines generated 728 synthetic sample-operations in total (5096 scalar feature values); 0 values fell outside the corresponding original training-fold minimum-maximum range.
+Suggested caution: remaining within a univariate minimum-maximum range does not demonstrate chemical feasibility or preservation of joint formulation constraints. SMOTE samples are mathematical interpolations used only for model fitting and were never added to validation folds or the independent hold-out set.

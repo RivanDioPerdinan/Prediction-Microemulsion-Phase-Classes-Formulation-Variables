@@ -1,0 +1,172 @@
+claim,manuscript_value,computed_value,absolute_difference,matches_manuscript_4dp
+Table 7: DT raw: accuracy_mean,0.872,0.8719696969696968,3.0303030303158174e-05,True
+Table 7: DT raw: accuracy_std,0.0582,0.0582151498589034,1.5149858903398816e-05,True
+Table 7: DT raw: f1_macro_mean,0.8428,0.8427919608105366,8.039189463349139e-06,True
+Table 7: DT raw: f1_macro_std,0.091,0.0910388216493736,3.882164937360488e-05,True
+Table 7: DT raw: balanced_accuracy_mean,0.8444,0.8443612596553773,3.874034462270082e-05,True
+Table 7: DT raw: balanced_accuracy_std,0.0872,0.0872053944026259,5.394402625896744e-06,True
+Table 7: DT raw: phase3_recall_mean,0.8467,0.8466666666666667,3.333333333332966e-05,True
+Table 7: DT raw: phase3_recall_std,0.166,0.1659986613065164,1.338693483621256e-06,True
+Table 7: DT scaling: accuracy_mean,0.872,0.8719696969696968,3.0303030303158174e-05,True
+Table 7: DT scaling: accuracy_std,0.0582,0.0582151498589034,1.5149858903398816e-05,True
+Table 7: DT scaling: f1_macro_mean,0.8428,0.8427919608105366,8.039189463349139e-06,True
+Table 7: DT scaling: f1_macro_std,0.091,0.0910388216493736,3.882164937360488e-05,True
+Table 7: DT scaling: balanced_accuracy_mean,0.8444,0.8443612596553773,3.874034462270082e-05,True
+Table 7: DT scaling: balanced_accuracy_std,0.0872,0.0872053944026259,5.394402625896744e-06,True
+Table 7: DT scaling: phase3_recall_mean,0.8467,0.8466666666666667,3.333333333332966e-05,True
+Table 7: DT scaling: phase3_recall_std,0.166,0.1659986613065164,1.338693483621256e-06,True
+Table 7: DT SMOTE: accuracy_mean,0.89,0.8899621212121213,3.787878787875343e-05,True
+Table 7: DT SMOTE: accuracy_std,0.0637,0.063667076372847,3.2923627153000345e-05,True
+Table 7: DT SMOTE: f1_macro_mean,0.8606,0.8605762737341685,2.3726265831580662e-05,True
+Table 7: DT SMOTE: f1_macro_std,0.0677,0.0677235555982296,2.3555598229599295e-05,True
+Table 7: DT SMOTE: balanced_accuracy_mean,0.8474,0.8473915626856803,8.437314319764688e-06,True
+Table 7: DT SMOTE: balanced_accuracy_std,0.079,0.0790487615515432,4.876155154319439e-05,True
+Table 7: DT SMOTE: phase3_recall_mean,0.7667,0.7666666666666666,3.3333333333440684e-05,True
+Table 7: DT SMOTE: phase3_recall_std,0.17,0.1699673171197595,3.268288024052546e-05,True
+Table 7: DT scaling+SMOTE: accuracy_mean,0.9085,0.9085227272727272,2.2727272727229852e-05,True
+Table 7: DT scaling+SMOTE: accuracy_std,0.0479,0.0479301394402154,3.0139440215404267e-05,True
+Table 7: DT scaling+SMOTE: f1_macro_mean,0.8853,0.885326158515013,2.615851501297506e-05,True
+Table 7: DT scaling+SMOTE: f1_macro_std,0.05,0.0499688808039889,3.111919601110624e-05,True
+Table 7: DT scaling+SMOTE: balanced_accuracy_mean,0.8741,0.874058229352347,4.177064765298333e-05,True
+Table 7: DT scaling+SMOTE: balanced_accuracy_std,0.0563,0.0563016803678233,1.680367823296558e-06,True
+Table 7: DT scaling+SMOTE: phase3_recall_mean,0.8067,0.8066666666666666,3.333333333332966e-05,True
+Table 7: DT scaling+SMOTE: phase3_recall_std,0.1422,0.1422048600513436,4.8600513436192205e-06,True
+Table 7: DT class weighting: accuracy_mean,0.9144,0.9143939393939394,6.060606060565021e-06,True
+Table 7: DT class weighting: accuracy_std,0.0589,0.0589012106588641,1.2106588640967142e-06,True
+Table 7: DT class weighting: f1_macro_mean,0.8988,0.8988063557723001,6.355772300015161e-06,True
+Table 7: DT class weighting: f1_macro_std,0.0682,0.0681652419558479,3.475804415209449e-05,True
+Table 7: DT class weighting: balanced_accuracy_mean,0.8868,0.8867855020796197,1.449792038032971e-05,True
+Table 7: DT class weighting: balanced_accuracy_std,0.0714,0.0714398731631545,3.9873163154499625e-05,True
+Table 7: DT class weighting: phase3_recall_mean,0.8467,0.8466666666666667,3.333333333332966e-05,True
+Table 7: DT class weighting: phase3_recall_std,0.166,0.1659986613065164,1.338693483621256e-06,True
+Table 7: DT shallow: accuracy_mean,0.8655,0.8655303030303031,3.030303030304715e-05,True
+Table 7: DT shallow: accuracy_std,0.0521,0.0521091533795363,9.15337953629608e-06,True
+Table 7: DT shallow: f1_macro_mean,0.85,0.8499997696282525,2.30371747456104e-07,True
+Table 7: DT shallow: f1_macro_std,0.0655,0.065470057346965,2.9942653035006095e-05,True
+Table 7: DT shallow: balanced_accuracy_mean,0.821,0.821010101010101,1.0101010101015717e-05,True
+Table 7: DT shallow: balanced_accuracy_std,0.0775,0.0774767887210845,2.3211278915497013e-05,True
+Table 7: DT shallow: phase3_recall_mean,0.7667,0.7666666666666666,3.3333333333440684e-05,True
+Table 7: DT shallow: phase3_recall_std,0.17,0.1699673171197595,3.268288024052546e-05,True
+Table 7: Random forest: accuracy_mean,0.8962,0.8962121212121211,1.2121212121130043e-05,True
+Table 7: Random forest: accuracy_std,0.0177,0.0176857841362556,1.421586374440037e-05,True
+Table 7: Random forest: f1_macro_mean,0.8813,0.8812932139247929,6.786075207099174e-06,True
+Table 7: Random forest: f1_macro_std,0.029,0.0290445012628839,4.450126288389755e-05,True
+Table 7: Random forest: balanced_accuracy_mean,0.8531,0.8531313131313132,3.1313131313215337e-05,True
+Table 7: Random forest: balanced_accuracy_std,0.0417,0.0417062866421233,6.286642123300157e-06,True
+Table 7: Random forest: phase3_recall_mean,0.7667,0.7666666666666666,3.3333333333440684e-05,True
+Table 7: Random forest: phase3_recall_std,0.17,0.1699673171197595,3.268288024052546e-05,True
+Table 7: Gradient boosting: accuracy_mean,0.9265,0.9265151515151516,1.5151515151634598e-05,True
+Table 7: Gradient boosting: accuracy_std,0.0559,0.0559016994374947,1.6994374947010282e-06,True
+Table 7: Gradient boosting: f1_macro_mean,0.9124,0.912437312468272,3.731246827198831e-05,True
+Table 7: Gradient boosting: f1_macro_std,0.0652,0.0651935060648155,6.493935184495592e-06,True
+Table 7: Gradient boosting: balanced_accuracy_mean,0.8935,0.8934521687462864,4.783125371354835e-05,True
+Table 7: Gradient boosting: balanced_accuracy_std,0.0779,0.0779164664176034,1.646641760340295e-05,True
+Table 7: Gradient boosting: phase3_recall_mean,0.8067,0.8066666666666666,3.333333333332966e-05,True
+Table 7: Gradient boosting: phase3_recall_std,0.1422,0.1422048600513436,4.8600513436192205e-06,True
+Table 7: Logistic L2: accuracy_mean,0.7379,0.7378787878787879,2.1212121212088597e-05,True
+Table 7: Logistic L2: accuracy_std,0.0757,0.0756817802651041,1.821973489590789e-05,True
+Table 7: Logistic L2: f1_macro_mean,0.7329,0.7328964929789518,3.507021048232417e-06,True
+Table 7: Logistic L2: f1_macro_std,0.073,0.0730351755378749,3.517553787490968e-05,True
+Table 7: Logistic L2: balanced_accuracy_mean,0.7402,0.7401901366607249,9.863339275106853e-06,True
+Table 7: Logistic L2: balanced_accuracy_std,0.0636,0.0635807718708207,1.9228129179302278e-05,True
+Table 7: Logistic L2: phase3_recall_mean,0.7667,0.7666666666666666,3.3333333333440684e-05,True
+Table 7: Logistic L2: phase3_recall_std,0.17,0.1699673171197595,3.268288024052546e-05,True
+Table 7: Majority baseline: accuracy_mean,0.5184,0.5183712121212121,2.8787878787905896e-05,True
+Table 7: Majority baseline: accuracy_std,0.0072,0.0071994612911925,5.387088075001212e-07,True
+Table 7: Majority baseline: f1_macro_mean,0.2276,0.2275918367346939,8.16326530608813e-06,True
+Table 7: Majority baseline: f1_macro_std,0.0021,0.0020687431628569,3.125683714309997e-05,True
+Table 7: Majority baseline: balanced_accuracy_mean,0.3333,0.3333333333333333,3.333333333332966e-05,True
+Table 7: Majority baseline: balanced_accuracy_std,0.0,0.0,0.0,True
+Table 7: Majority baseline: phase3_recall_mean,0.0,0.0,0.0,True
+Table 7: Majority baseline: phase3_recall_std,0.0,0.0,0.0,True
+Table 7: DT omit potential: accuracy_mean,0.8415,0.8414772727272727,2.2727272727340875e-05,True
+Table 7: DT omit potential: accuracy_std,0.033,0.0330463932521974,4.639325219740059e-05,True
+Table 7: DT omit potential: f1_macro_mean,0.7995,0.7995260866777893,2.6086677789360913e-05,True
+Table 7: DT omit potential: f1_macro_std,0.062,0.0619728623548724,2.713764512760064e-05,True
+Table 7: DT omit potential: balanced_accuracy_mean,0.8083,0.8083184789067144,1.84789067143587e-05,True
+Table 7: DT omit potential: balanced_accuracy_std,0.0715,0.0715442358900598,4.4235890059807215e-05,True
+Table 7: DT omit potential: phase3_recall_mean,0.8067,0.8066666666666666,3.333333333332966e-05,True
+Table 7: DT omit potential: phase3_recall_std,0.2006,0.200554786086551,4.521391344899928e-05,True
+Table 7: DT normalized masses: accuracy_mean,0.9023,0.9022727272727272,2.727272727276464e-05,True
+Table 7: DT normalized masses: accuracy_std,0.0503,0.0502804348668034,1.956513319659875e-05,True
+Table 7: DT normalized masses: f1_macro_mean,0.8794,0.8793567215858238,4.3278414176173285e-05,True
+Table 7: DT normalized masses: f1_macro_std,0.052,0.0520332743108813,3.3274310881299674e-05,True
+Table 7: DT normalized masses: balanced_accuracy_mean,0.8747,0.8746642899584076,3.571004159241831e-05,True
+Table 7: DT normalized masses: balanced_accuracy_std,0.0577,0.0576697986673045,3.0201332695503624e-05,True
+Table 7: DT normalized masses: phase3_recall_mean,0.8467,0.8466666666666667,3.333333333332966e-05,True
+Table 7: DT normalized masses: phase3_recall_std,0.166,0.1659986613065164,1.338693483621256e-06,True
+Table 8: DT scaling+SMOTE: f1_macro_mean,0.7667,0.7667140712785081,1.4071278508054341e-05,True
+Table 8: DT scaling+SMOTE: f1_macro_std,0.1576,0.157633572621316,3.357262131600813e-05,True
+Table 8: DT scaling+SMOTE: balanced_accuracy_mean,0.7883,0.7882709235209235,2.9076479076461936e-05,True
+Table 8: DT scaling+SMOTE: balanced_accuracy_std,0.1233,0.123329479638086,2.9479638085999627e-05,True
+Table 8: DT scaling+SMOTE: phase3_recall_mean,0.8273,0.8273333333333334,3.333333333332966e-05,True
+Table 8: DT scaling+SMOTE: phase3_recall_std,0.158,0.1580335507878095,3.355078780950538e-05,True
+Table 8: DT class weighting: f1_macro_mean,0.7755,0.7755482879084085,4.8287908408495284e-05,True
+Table 8: DT class weighting: f1_macro_std,0.1615,0.1614791760466805,2.0823953319509814e-05,True
+Table 8: DT class weighting: balanced_accuracy_mean,0.7918,0.7918499278499279,4.9927849927966506e-05,True
+Table 8: DT class weighting: balanced_accuracy_std,0.1263,0.1263313120848035,3.1312084803503115e-05,True
+Table 8: DT class weighting: phase3_recall_mean,0.7953,0.7953333333333333,3.333333333332966e-05,True
+Table 8: DT class weighting: phase3_recall_std,0.1854,0.1854100071417379,1.0007141737877756e-05,True
+Table 8: DT shallow: f1_macro_mean,0.7753,0.7753230962513207,2.309625132068671e-05,True
+Table 8: DT shallow: f1_macro_std,0.1201,0.1200990301762915,9.698237084937444e-07,True
+Table 8: DT shallow: balanced_accuracy_mean,0.7617,0.7616796536796536,2.0346320346420477e-05,True
+Table 8: DT shallow: balanced_accuracy_std,0.1014,0.1014455134165604,4.5513416560394315e-05,True
+Table 8: DT shallow: phase3_recall_mean,0.7353,0.7353333333333333,3.333333333332966e-05,True
+Table 8: DT shallow: phase3_recall_std,0.1681,0.168144468711512,4.446871151200793e-05,True
+Table 8: Random forest: f1_macro_mean,0.786,0.7860228693522515,2.2869352251486674e-05,True
+Table 8: Random forest: f1_macro_std,0.105,0.1049979208391444,2.079160855594786e-06,True
+Table 8: Random forest: balanced_accuracy_mean,0.7837,0.7836930014430014,6.9985569985941964e-06,True
+Table 8: Random forest: balanced_accuracy_std,0.0871,0.0870632308982292,3.676910177079218e-05,True
+Table 8: Random forest: phase3_recall_mean,0.7753,0.7753333333333333,3.333333333332966e-05,True
+Table 8: Random forest: phase3_recall_std,0.1709,0.1708734397918642,2.6560208135795182e-05,True
+Table 8: Gradient boosting: f1_macro_mean,0.8271,0.8270816916287335,1.8308371266484436e-05,True
+Table 8: Gradient boosting: f1_macro_std,0.1263,0.1262997085560546,2.914439453938211e-07,True
+Table 8: Gradient boosting: balanced_accuracy_mean,0.827,0.8269610389610389,3.896103896106062e-05,True
+Table 8: Gradient boosting: balanced_accuracy_std,0.1082,0.1081609045160117,3.909548398831064e-05,True
+Table 8: Gradient boosting: phase3_recall_mean,0.7947,0.7946666666666666,3.333333333332966e-05,True
+Table 8: Gradient boosting: phase3_recall_std,0.1716,0.1716083713184644,8.371318464400757e-06,True
+Table 8: Logistic L2: f1_macro_mean,0.697,0.697039341289803,3.934128980309648e-05,True
+Table 8: Logistic L2: f1_macro_std,0.1415,0.1415147071546202,1.4707154620208218e-05,True
+Table 8: Logistic L2: balanced_accuracy_mean,0.7117,0.7116569264069263,4.307359307365033e-05,True
+Table 8: Logistic L2: balanced_accuracy_std,0.1118,0.1117690056633001,3.0994336699896596e-05,True
+Table 8: Logistic L2: phase3_recall_mean,0.7393,0.7393333333333334,3.3333333333440684e-05,True
+Table 8: Logistic L2: phase3_recall_std,0.2219,0.2218955649024018,4.435097598176618e-06,True
+Table 8: Majority baseline: f1_macro_mean,0.2262,0.2261903860674615,9.613932538510284e-06,True
+Table 8: Majority baseline: f1_macro_std,0.0146,0.0145943812594445,5.6187405554995046e-06,True
+Table 8: Majority baseline: balanced_accuracy_mean,0.3333,0.3333333333333332,3.333333333321864e-05,True
+Table 8: Majority baseline: balanced_accuracy_std,0.0,0.0,0.0,True
+Table 8: Majority baseline: phase3_recall_mean,0.0,0.0,0.0,True
+Table 8: Majority baseline: phase3_recall_std,0.0,0.0,0.0,True
+Table 8: DT omit potential: f1_macro_mean,0.7848,0.78478375584977,1.6244150230049215e-05,True
+Table 8: DT omit potential: f1_macro_std,0.1556,0.1556212665243385,2.1266524338509063e-05,True
+Table 8: DT omit potential: balanced_accuracy_mean,0.803,0.8030357142857143,3.571428571425006e-05,True
+Table 8: DT omit potential: balanced_accuracy_std,0.1221,0.1220863438999674,1.3656100032594098e-05,True
+Table 8: DT omit potential: phase3_recall_mean,0.8227,0.8226666666666667,3.333333333332966e-05,True
+Table 8: DT omit potential: phase3_recall_std,0.147,0.1469940687096852,5.931290314786786e-06,True
+original_cv_accuracy,0.9085,0.9085227272727272,2.2727272727229852e-05,True
+original_cv_f1_macro,0.8853,0.885326158515013,2.615851501297506e-05,True
+holdout_accuracy,0.8095,0.8095238095238095,2.3809523809537048e-05,True
+holdout_f1_macro,0.6647,0.6646630601749816,3.693982501840054e-05,True
+phase3_exact_ci95_low,0.0042,0.0042107445144895,1.0744514489500513e-05,True
+phase3_exact_ci95_high,0.6412,0.6412345789974864,3.4578997486378604e-05,True
+equal_prior_expected_accuracy,0.6681,0.6681096681096681,9.668109668070635e-06,True
+phase3_half_prior_expected_accuracy,0.5427,0.5427489177489178,4.891774891779832e-05,True
+mi_composition_rank_spearman,0.8214,0.8214285714285715,2.8571428571488866e-05,True
+rank_spearman_min,0.3929,0.39285714285714285,4.285714285717779e-05,True
+rank_spearman_max,1.0,1.0,0.0,True
+kendall_w,0.7202,0.7202380952380952,3.809523809528148e-05,True
+proxy_groups_cleaned,94.0,94.0,0.0,True
+proxy_groups_training,81.0,81.0,0.0,True
+proxy_groups_crossing_original_split,16.0,16.0,0.0,True
+training_hlb_levels,10.0,10.0,0.0,True
+hlb_level_count_min,4.0,4.0,0.0,True
+hlb_level_count_max,80.0,80.0,0.0,True
+"holdout_confusion_matrix[0,0]",20.0,20.0,0.0,True
+"holdout_confusion_matrix[0,1]",2.0,2.0,0.0,True
+"holdout_confusion_matrix[0,2]",0.0,0.0,0.0,True
+"holdout_confusion_matrix[1,0]",1.0,1.0,0.0,True
+"holdout_confusion_matrix[1,1]",13.0,13.0,0.0,True
+"holdout_confusion_matrix[1,2]",0.0,0.0,0.0,True
+"holdout_confusion_matrix[2,0]",3.0,3.0,0.0,True
+"holdout_confusion_matrix[2,1]",2.0,2.0,0.0,True
+"holdout_confusion_matrix[2,2]",1.0,1.0,0.0,True

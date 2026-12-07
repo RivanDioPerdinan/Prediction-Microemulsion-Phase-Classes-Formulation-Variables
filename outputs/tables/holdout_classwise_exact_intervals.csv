@@ -1,0 +1,4 @@
+phase,true_positive,false_positive,false_negative,true_negative,support,predicted_positive,precision,recall,recall_exact_ci95_low,recall_exact_ci95_high,interval_method
+1,20,4,2,16,22,24,0.8333333333333334,0.9090909090909091,0.7083872584460449,0.9887944139758335,Clopper-Pearson; class-conditional binomial assumption
+2,13,4,1,24,14,17,0.7647058823529411,0.9285714285714286,0.6613155100681788,0.9981932193408724,Clopper-Pearson; class-conditional binomial assumption
+3,1,0,5,36,6,1,1.0,0.16666666666666666,0.004210744514489595,0.6412345789974864,Clopper-Pearson; class-conditional binomial assumption

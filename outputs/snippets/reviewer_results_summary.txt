@@ -1,0 +1,31 @@
+Reproduced reviewer analyses
+
+Training-only five-fold results (mean +/- sample SD):
+DT raw: macro F1 0.8428 +/- 0.0910; balanced accuracy 0.8444; Phase 3 recall 0.8467
+DT scaling: macro F1 0.8428 +/- 0.0910; balanced accuracy 0.8444; Phase 3 recall 0.8467
+DT SMOTE: macro F1 0.8606 +/- 0.0677; balanced accuracy 0.8474; Phase 3 recall 0.7667
+DT scaling+SMOTE: macro F1 0.8853 +/- 0.0500; balanced accuracy 0.8741; Phase 3 recall 0.8067
+DT class weighting: macro F1 0.8988 +/- 0.0682; balanced accuracy 0.8868; Phase 3 recall 0.8467
+DT shallow: macro F1 0.8500 +/- 0.0655; balanced accuracy 0.8210; Phase 3 recall 0.7667
+Random forest: macro F1 0.8813 +/- 0.0290; balanced accuracy 0.8531; Phase 3 recall 0.7667
+Gradient boosting: macro F1 0.9124 +/- 0.0652; balanced accuracy 0.8935; Phase 3 recall 0.8067
+Logistic L2: macro F1 0.7329 +/- 0.0730; balanced accuracy 0.7402; Phase 3 recall 0.7667
+Majority baseline: macro F1 0.2276 +/- 0.0021; balanced accuracy 0.3333; Phase 3 recall 0.0000
+DT omit potential: macro F1 0.7995 +/- 0.0620; balanced accuracy 0.8083; Phase 3 recall 0.8067
+DT normalized masses: macro F1 0.8794 +/- 0.0520; balanced accuracy 0.8747; Phase 3 recall 0.8467
+
+Repeated proxy-group sensitivity (50 training validation folds):
+DT scaling+SMOTE: macro F1 0.7667 +/- 0.1576
+DT class weighting: macro F1 0.7755 +/- 0.1615
+DT shallow: macro F1 0.7753 +/- 0.1201
+Random forest: macro F1 0.7860 +/- 0.1050
+Gradient boosting: macro F1 0.8271 +/- 0.1263
+Logistic L2: macro F1 0.6970 +/- 0.1415
+Majority baseline: macro F1 0.2262 +/- 0.0146
+DT omit potential: macro F1 0.7848 +/- 0.1556
+
+Experimental evidence unavailable:
+Exact visual boundaries, blinding, preparation/equilibration metadata, repeated assessments, and rater agreement cannot be reconstructed.
+Thermodynamic confirmation, verified batch identifiers, full component masses and prospective/external experiments are unavailable.
+Proxy grouping is sensitivity analysis; marginal ranges are not a validated joint domain. Synthetic points are not experimental formulations.
+The original internal holdout has been examined and is not a pristine test for new classifiers.

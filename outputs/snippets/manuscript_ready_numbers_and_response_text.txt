@@ -1,0 +1,41 @@
+MANUSCRIPT-READY NUMBERS AND TEXT
+=================================
+
+Cleaned dataset size: 206 samples.
+Cleaned class distribution: {'1': 107, '2': 67, '3': 32}.
+Train-test split: stratified 80:20 with random_state=42.
+Model selection: one stratified 5-fold cross-validation run on the training set only (5 validation results per configuration; no CV repeats).
+No categorical encoding was used because all seven input variables are numerical.
+Scaling and SMOTE were applied only inside training pipelines and cross-validation folds.
+The original fixed holdout was excluded from primary feature ranking, SHAP backgrounds, model selection, cross-validation and preprocessing fitting. Alternative holdout comparisons were descriptive post hoc outputs. The separate 50-seed split sensitivity re-partitions all cleaned records and never feeds model selection.
+Feature-subset comparisons were training-only but non-nested and were not used to select the final full-feature model.
+Mutual Information was computed once on the complete training set; LinearSVC-L1/L2 were computed once on the complete training set after training-set-only scaling; only SHAP was averaged across the same five fixed folds. Every resulting fixed subset was then compared on those same five folds.
+
+Best model selected by training-only 5-fold CV: DecisionTree + scaling + SMOTE.
+Stratified 5-fold CV for the selected model: accuracy = 0.9085 ± 0.0479; precision = 0.9134 ± 0.0592; recall = 0.8741 ± 0.0563; F1-score = 0.8853 ± 0.0500.
+Final hold-out evaluation of the pre-selected model: accuracy = 0.8095; precision = 0.8660; recall = 0.6681; F1-score = 0.6647.
+
+Top feature rankings:
+Mutual Information: Surfactant (HLB), Co-Surfactant (Ratio), Surfactant Amount (g), Oil Amount (g), Water Phase Amount (g), Oil (mPa.s)
+LinearSVC-L1: Co-Surfactant (Ratio), Surfactant Amount (g), Surfactant (HLB), Oil (mPa.s), Water-phase potential (V), Water Phase Amount (g)
+LinearSVC-L2: Co-Surfactant (Ratio), Surfactant Amount (g), Surfactant (HLB), Oil (mPa.s), Water-phase potential (V), Water Phase Amount (g)
+SHAP – Decision Tree: Surfactant (HLB), Co-Surfactant (Ratio), Oil (mPa.s), Water-phase potential (V), Surfactant Amount (g), Oil Amount (g)
+SHAP – SVM-linear with SMOTE: Surfactant (HLB), Co-Surfactant (Ratio), Water-phase potential (V), Oil (mPa.s), Oil Amount (g), Surfactant Amount (g)
+SHAP – SVM-linear without SMOTE: Surfactant (HLB), Co-Surfactant (Ratio), Oil (mPa.s), Water-phase potential (V), Surfactant Amount (g), Oil Amount (g)
+
+Hold-out confusion matrix counts:
+          Pred_1  Pred_2  Pred_3
+Actual_1      20       2       0
+Actual_2       1      13       0
+Actual_3       3       2       1
+
+Class-wise hold-out metrics:
+       label  precision   recall  f1-score  support
+           1   0.833333 0.909091  0.869565       22
+           2   0.764706 0.928571  0.838710       14
+           3   1.000000 0.166667  0.285714        6
+   macro avg   0.866013 0.668110  0.664663       42
+weighted avg   0.834267 0.809524  0.775873       42
+
+Suggested reviewer-response sentence:
+The revised reproducibility package provides a manuscript-specific implementation. It contains the exact dataset, source code, fixed random seed, environment file, and generated output tables and figures. The script uses only the seven numerical formulation variables described in the manuscript, applies SMOTE and scaling only within training pipelines, computes feature importance using training data only, and keeps the hold-out test set outside model selection; any additional hold-out comparisons are labelled descriptive post hoc analyses.

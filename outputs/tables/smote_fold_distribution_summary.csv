@@ -1,0 +1,4 @@
+class,before_mean,before_min,before_max,after_mean,after_min,after_max
+Phase 1,68.0,68,68,68.0,68,68
+Phase 2,42.4,42,43,68.0,68,68
+Phase 3,20.8,20,21,68.0,68,68

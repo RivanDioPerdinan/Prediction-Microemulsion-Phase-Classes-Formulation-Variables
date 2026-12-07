@@ -1,0 +1,71 @@
+smote_pipeline,scaling_before_smote,fold,feature,original_min,original_max,post_smote_min,post_smote_max,synthetic_only_min,synthetic_only_max,synthetic_values_checked,below_original_fold_min_count,above_original_fold_max_count,out_of_original_fold_range_count
+no_scaling_then_smote,False,1,Oil (mPa.s),3.7,247.0,3.7,247.0,10.0,247.0,73,0,0,0
+no_scaling_then_smote,False,1,Oil Amount (g),7.25,8.85,7.25,8.85,7.25,8.85,73,0,0,0
+no_scaling_then_smote,False,1,Surfactant (HLB),4.3,19.8,4.3,19.8,4.572425644363,18.780698009307,73,0,0,0
+no_scaling_then_smote,False,1,Surfactant Amount (g),1.625,3.75,1.625,3.75,1.625,2.985777316616,73,0,0,0
+no_scaling_then_smote,False,1,Water-phase potential (V),-0.44,0.456,-0.44,0.456,-0.44,0.449951177711,73,0,0,0
+no_scaling_then_smote,False,1,Water Phase Amount (g),0.6,0.8,0.6,0.8,0.6,0.8,73,0,0,0
+no_scaling_then_smote,False,1,Co-Surfactant (Ratio),0.0,2.0,0.0,2.0,0.407585431138,1.988974589726,73,0,0,0
+standard_scaler_then_smote_inverse_transformed,True,1,Oil (mPa.s),3.7,247.0,3.7,247.0,10.0,247.0,73,0,0,0
+standard_scaler_then_smote_inverse_transformed,True,1,Oil Amount (g),7.25,8.85,7.25,8.85,7.25,8.85,73,0,0,0
+standard_scaler_then_smote_inverse_transformed,True,1,Surfactant (HLB),4.3,19.8,4.3,19.8,4.3,19.8,73,0,0,0
+standard_scaler_then_smote_inverse_transformed,True,1,Surfactant Amount (g),1.625,3.75,1.625,3.75,1.625,3.75,73,0,0,0
+standard_scaler_then_smote_inverse_transformed,True,1,Water-phase potential (V),-0.44,0.456,-0.44,0.456,-0.44,0.454966661349,73,0,0,0
+standard_scaler_then_smote_inverse_transformed,True,1,Water Phase Amount (g),0.6,0.8,0.6,0.8,0.6,0.8,73,0,0,0
+standard_scaler_then_smote_inverse_transformed,True,1,Co-Surfactant (Ratio),0.0,2.0,0.0,2.0,0.0,1.968686707544,73,0,0,0
+no_scaling_then_smote,False,2,Oil (mPa.s),3.7,247.0,3.7,247.0,4.578811322108,70.5,73,0,0,0
+no_scaling_then_smote,False,2,Oil Amount (g),7.25,8.85,7.25,8.85,7.25,8.85,73,0,0,0
+no_scaling_then_smote,False,2,Surfactant (HLB),4.3,19.8,4.3,19.8,4.402190907984,19.292597574715,73,0,0,0
+no_scaling_then_smote,False,2,Surfactant Amount (g),1.625,3.75,1.625,3.75,1.625,3.628028263153,73,0,0,0
+no_scaling_then_smote,False,2,Water-phase potential (V),-0.44,0.456,-0.44,0.456,-0.44,0.456,73,0,0,0
+no_scaling_then_smote,False,2,Water Phase Amount (g),0.6,0.8,0.6,0.8,0.6,0.8,73,0,0,0
+no_scaling_then_smote,False,2,Co-Surfactant (Ratio),0.0,2.0,0.0,2.0,0.065051592985,2.0,73,0,0,0
+standard_scaler_then_smote_inverse_transformed,True,2,Oil (mPa.s),3.7,247.0,3.7,247.0,4.578811322108,124.198755882358,73,0,0,0
+standard_scaler_then_smote_inverse_transformed,True,2,Oil Amount (g),7.25,8.85,7.25,8.85,7.25,8.85,73,0,0,0
+standard_scaler_then_smote_inverse_transformed,True,2,Surfactant (HLB),4.3,19.8,4.3,19.8,4.3,19.8,73,0,0,0
+standard_scaler_then_smote_inverse_transformed,True,2,Surfactant Amount (g),1.625,3.75,1.625,3.75,1.625,3.75,73,0,0,0
+standard_scaler_then_smote_inverse_transformed,True,2,Water-phase potential (V),-0.44,0.456,-0.44,0.456,-0.44,0.454092657938,73,0,0,0
+standard_scaler_then_smote_inverse_transformed,True,2,Water Phase Amount (g),0.6,0.8,0.6,0.8,0.6,0.8,73,0,0,0
+standard_scaler_then_smote_inverse_transformed,True,2,Co-Surfactant (Ratio),0.0,2.0,0.0,2.0,0.0,1.957079023772,73,0,0,0
+no_scaling_then_smote,False,3,Oil (mPa.s),3.7,247.0,3.7,247.0,3.992637600136,247.0,73,0,0,0
+no_scaling_then_smote,False,3,Oil Amount (g),7.25,8.85,7.25,8.85,7.25,8.85,73,0,0,0
+no_scaling_then_smote,False,3,Surfactant (HLB),4.3,19.8,4.3,19.8,4.514878650814,19.8,73,0,0,0
+no_scaling_then_smote,False,3,Surfactant Amount (g),1.625,3.75,1.625,3.75,1.625,3.716071714032,73,0,0,0
+no_scaling_then_smote,False,3,Water-phase potential (V),-0.44,0.456,-0.44,0.456,-0.44,0.456,73,0,0,0
+no_scaling_then_smote,False,3,Water Phase Amount (g),0.6,0.8,0.6,0.8,0.6,0.8,73,0,0,0
+no_scaling_then_smote,False,3,Co-Surfactant (Ratio),0.0,2.0,0.0,2.0,0.170524123687,2.0,73,0,0,0
+standard_scaler_then_smote_inverse_transformed,True,3,Oil (mPa.s),3.7,247.0,3.7,247.0,3.992637600136,247.0,73,0,0,0
+standard_scaler_then_smote_inverse_transformed,True,3,Oil Amount (g),7.25,8.85,7.25,8.85,7.25,8.85,73,0,0,0
+standard_scaler_then_smote_inverse_transformed,True,3,Surfactant (HLB),4.3,19.8,4.3,19.8,4.3,19.8,73,0,0,0
+standard_scaler_then_smote_inverse_transformed,True,3,Surfactant Amount (g),1.625,3.75,1.625,3.75,1.625,3.75,73,0,0,0
+standard_scaler_then_smote_inverse_transformed,True,3,Water-phase potential (V),-0.44,0.456,-0.44,0.456,-0.44,0.456,73,0,0,0
+standard_scaler_then_smote_inverse_transformed,True,3,Water Phase Amount (g),0.6,0.8,0.6,0.8,0.6,0.8,73,0,0,0
+standard_scaler_then_smote_inverse_transformed,True,3,Co-Surfactant (Ratio),0.0,2.0,0.0,2.0,0.0,1.992606028597,73,0,0,0
+no_scaling_then_smote,False,4,Oil (mPa.s),3.7,247.0,3.7,247.0,3.783569255307,247.0,73,0,0,0
+no_scaling_then_smote,False,4,Oil Amount (g),7.25,8.85,7.25,8.85,7.25,8.85,73,0,0,0
+no_scaling_then_smote,False,4,Surfactant (HLB),4.3,19.8,4.3,19.8,4.807966416369,19.8,73,0,0,0
+no_scaling_then_smote,False,4,Surfactant Amount (g),1.625,3.75,1.625,3.75,1.625,3.718557910888,73,0,0,0
+no_scaling_then_smote,False,4,Water-phase potential (V),-0.44,0.456,-0.44,0.456,-0.44,0.456,73,0,0,0
+no_scaling_then_smote,False,4,Water Phase Amount (g),0.6,0.8,0.6,0.8,0.6,0.8,73,0,0,0
+no_scaling_then_smote,False,4,Co-Surfactant (Ratio),0.0,2.0,0.0,2.0,0.016769114193,1.70057809585,73,0,0,0
+standard_scaler_then_smote_inverse_transformed,True,4,Oil (mPa.s),3.7,247.0,3.7,247.0,3.783569255307,247.0,73,0,0,0
+standard_scaler_then_smote_inverse_transformed,True,4,Oil Amount (g),7.25,8.85,7.25,8.85,7.25,8.85,73,0,0,0
+standard_scaler_then_smote_inverse_transformed,True,4,Surfactant (HLB),4.3,19.8,4.3,19.8,4.3,19.8,73,0,0,0
+standard_scaler_then_smote_inverse_transformed,True,4,Surfactant Amount (g),1.625,3.75,1.625,3.75,1.625,3.75,73,0,0,0
+standard_scaler_then_smote_inverse_transformed,True,4,Water-phase potential (V),-0.44,0.456,-0.44,0.456,-0.44,0.454865857091,73,0,0,0
+standard_scaler_then_smote_inverse_transformed,True,4,Water Phase Amount (g),0.6,0.8,0.6,0.8,0.6,0.8,73,0,0,0
+standard_scaler_then_smote_inverse_transformed,True,4,Co-Surfactant (Ratio),0.0,2.0,0.0,2.0,0.0,1.743538511311,73,0,0,0
+no_scaling_then_smote,False,5,Oil (mPa.s),3.7,247.0,3.7,247.0,3.783569255307,247.0,72,0,0,0
+no_scaling_then_smote,False,5,Oil Amount (g),7.25,8.85,7.25,8.85,7.25,8.85,72,0,0,0
+no_scaling_then_smote,False,5,Surfactant (HLB),4.3,19.8,4.3,19.8,4.838204897301,19.8,72,0,0,0
+no_scaling_then_smote,False,5,Surfactant Amount (g),1.625,3.75,1.625,3.75,1.625,3.75,72,0,0,0
+no_scaling_then_smote,False,5,Water-phase potential (V),-0.44,0.456,-0.44,0.456,-0.44,0.456,72,0,0,0
+no_scaling_then_smote,False,5,Water Phase Amount (g),0.6,0.8,0.6,0.8,0.6,0.8,72,0,0,0
+no_scaling_then_smote,False,5,Co-Surfactant (Ratio),0.0,2.0,0.0,2.0,0.0,2.0,72,0,0,0
+standard_scaler_then_smote_inverse_transformed,True,5,Oil (mPa.s),3.7,247.0,3.7,247.0,3.783569255307,247.0,72,0,0,0
+standard_scaler_then_smote_inverse_transformed,True,5,Oil Amount (g),7.25,8.85,7.25,8.85,7.25,8.85,72,0,0,0
+standard_scaler_then_smote_inverse_transformed,True,5,Surfactant (HLB),4.3,19.8,4.3,19.8,4.671768212274,19.8,72,0,0,0
+standard_scaler_then_smote_inverse_transformed,True,5,Surfactant Amount (g),1.625,3.75,1.625,3.75,1.625,3.75,72,0,0,0
+standard_scaler_then_smote_inverse_transformed,True,5,Water-phase potential (V),-0.44,0.456,-0.44,0.456,-0.44,0.45485342514,72,0,0,0
+standard_scaler_then_smote_inverse_transformed,True,5,Water Phase Amount (g),0.6,0.8,0.6,0.8,0.6,0.8,72,0,0,0
+standard_scaler_then_smote_inverse_transformed,True,5,Co-Surfactant (Ratio),0.0,2.0,0.0,2.0,0.0,1.996072301954,72,0,0,0

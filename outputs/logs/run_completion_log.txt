@@ -1,0 +1,8 @@
+Finished successfully.
+Dataset: D:\Perkuliahan\Tugas Akhir Kuliah\Revisi Reviewer Prediksi Kelas Fasa\06122026 - JADS\microemulsion-ml\data\raw_dataset.csv
+Output directory: D:\Perkuliahan\Tugas Akhir Kuliah\Revisi Reviewer Prediksi Kelas Fasa\06122026 - JADS\microemulsion-ml\outputs
+Selected model: DecisionTree + scaling + SMOTE
+Figure DPI: 600
+SHAP available: True
+Numeric claims matching manuscript: 171/171
+Numeric claims requiring reconciliation: 0

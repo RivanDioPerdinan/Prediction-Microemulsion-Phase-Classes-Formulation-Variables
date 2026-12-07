@@ -1,0 +1,21 @@
+Reproducible workflow summary
+=============================
+Random state: 42
+Dataset: manuscript-specific dataset with seven numerical formulation variables and target column 'phase'
+Train-test split: stratified 80:20
+Model selection: one stratified 5-fold CV run on training data only; no CV repeats
+Model configurations: fixed scikit-learn hyperparameters; no exhaustive grid search was used. A targeted Decision Tree max_depth sensitivity analysis was performed for values [3, 5, 7, 10, None].
+Categorical encoding: not used
+Scaling: fitted only within training pipelines/folds
+SMOTE: applied only inside training pipelines/folds, never before splitting
+Mutual Information: computed once on the complete training set
+LinearSVC-L1/L2: computed once on the complete training set after training-set-only scaling
+SHAP: averaged across the same five fixed training/validation folds
+Feature-subset evaluation: descriptive, training-only, and non-nested; not used to select the final full-feature model
+SHAP: backgrounds from CV training folds; explained instances from their validation folds, all inside the original training partition
+Hold-out test: used only after model selection for final evaluation and clearly labelled descriptive post hoc comparisons
+Supplementary classifiers: original training partition only; class weighting, ensembles, shallow and majority baselines, potential ablation and partial mass normalization
+Proxy-group sensitivity: 10 repeats of 5 folds, seeds 1-10; exact descriptor tuples, not verified batches
+Separate 50-seed split sensitivity: re-partitions the full cleaned dataset; descriptive, not used for model selection
+Chemical evidence: recorded visual categories; no verified thermodynamic labels, observer agreement, full composition or external experiments
+Figure resolution: 600 dpi

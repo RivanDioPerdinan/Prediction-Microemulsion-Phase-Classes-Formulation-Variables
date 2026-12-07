@@ -1,0 +1,11 @@
+test_exact_interval_and_prior_reweighting_from_known_confusion (test_revision_safety.RevisionSafetyTests.test_exact_interval_and_prior_reweighting_from_known_confusion) ... ok
+test_infinity_cannot_enter_cross_validation (test_revision_safety.RevisionSafetyTests.test_infinity_cannot_enter_cross_validation) ... ok
+test_partial_normalization_preserves_non_mass_variables_and_source (test_revision_safety.RevisionSafetyTests.test_partial_normalization_preserves_non_mass_variables_and_source) ... ok
+test_phase_labels_are_not_silently_truncated (test_revision_safety.RevisionSafetyTests.test_phase_labels_are_not_silently_truncated) ... ok
+test_proxy_group_leakage_is_rejected_before_fit (test_revision_safety.RevisionSafetyTests.test_proxy_group_leakage_is_rejected_before_fit) ... ok
+test_smote_rejects_singleton_minority (test_revision_safety.RevisionSafetyTests.test_smote_rejects_singleton_minority) ... ok
+
+----------------------------------------------------------------------
+Ran 6 tests in 0.166s
+
+OK

@@ -1,0 +1,25 @@
+Chemical and experimental information limits
+
+Visual target and label reliability (R1-1; R2-2; R3-2)
+Exact category boundaries, observation and equilibration protocols, blinding, repeated assessments and independent rater agreement are not documented. The labels are retained as recorded visual categories. No Winsor mapping or thermodynamic confirmation is inferred.
+
+Formulation identity and conditions (R1-5; R3-6)
+Complete component identities, molecular grades, suppliers, salinity, temperature and sample-level preparation conditions are unavailable. Seven numeric descriptors do not provide a complete molecular or experimental representation.
+
+Water-phase potential (R2-5)
+Its precise physicochemical identity, instrument/reference, measurement protocol and timing are unavailable. Exclusion is an ablation sensitivity analysis; neither leakage nor causality is established. Prospective predictors require verified pre-outcome availability.
+
+Composition and physical baselines (R1-5; R3-5; R3-6)
+Absolute co-surfactant mass is missing. Normalizing the three recorded masses by their subtotal gives partial fractions, not complete mixture fractions. A validated physicochemical phase diagram cannot be reconstructed from incomplete composition and unconfirmed thermodynamic labels.
+
+Synthetic samples (R1-4; R2-6)
+SMOTE interpolates numerical descriptors for training only. Staying within marginal ranges does not demonstrate chemical feasibility, physical realizability or experimentally confirmed class identity.
+
+Batch and series independence (R3-3; R3-7)
+Verified experimental batch or formulation-series identifiers are unavailable. Exact descriptor tuples provide proxy groups only. Repeated proxy-group validation is sensitivity analysis, not actual batch-held-out validation.
+
+External validity and concentration domain (R1-6; R3-7)
+No new independent or prospective experiments are available. Marginal observed ranges do not define a validated joint formulation domain. Practical extrapolation and novel-formulation screening require independently prepared experimental series.
+
+Minority-class evidence (R1-2; R3-1)
+Only six Phase 3 observations occur in the fixed holdout and one is correctly identified. The wide uncertainty intervals and split dependence limit reliability. New Phase 3 measurements cannot be supplied by synthetic oversampling.

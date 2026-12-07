@@ -1,0 +1,9 @@
+configuration,mean,std,min,max
+DT scaling+SMOTE,4.03,1.7682286766878388,1.0,7.0
+DT class weighting,3.92,1.8080319664864155,1.0,7.0
+DT shallow,3.92,2.071083715136122,1.0,7.0
+Random forest,3.84,1.4688604496030804,1.0,7.0
+Gradient boosting,2.94,1.9103370789214242,1.0,7.0
+Logistic L2,5.5,1.843355414366277,1.0,7.0
+Majority baseline,8.0,0.0,8.0,8.0
+DT omit potential,3.85,2.0928693319976586,1.0,7.0

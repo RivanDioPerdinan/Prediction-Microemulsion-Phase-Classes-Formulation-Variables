@@ -1,0 +1,301 @@
+{
+  "supplementary_resampling": "imbalanced-learn SMOTE; original pinned environment",
+  "manuscript_method_difference": "Standard imbalanced-learn reproduces Table 7; corrected sklearn 1.8 group shuffling is reproduced through public unshuffled 1.4.2 splitter and seeded group-ID permutation.",
+  "proxy_split_algorithm": "StratifiedGroupKFold 1.8.0 compatible corrected group mapping",
+  "supplementary_models_use_fixed_holdout": false,
+  "proxy_definition": [
+    "Oil (mPa.s)",
+    "Surfactant (HLB)",
+    "Co-Surfactant (Ratio)"
+  ],
+  "proxy_groups_cleaned": 94,
+  "proxy_id_order": "first appearance in the complete cleaned dataset before splitting; pd.factorize(sort=False)",
+  "proxy_groups_training": 81,
+  "proxy_groups_crossing_original_split": 16,
+  "proxy_validation_seeds": [
+    1,
+    2,
+    3,
+    4,
+    5,
+    6,
+    7,
+    8,
+    9,
+    10
+  ],
+  "proxy_validation_folds": 50,
+  "ranking_agreement": {
+    "n_features": 7,
+    "n_methods": 6,
+    "spearman_min": 0.39285714285714285,
+    "spearman_max": 1.0,
+    "kendall_w": 0.7202380952380952,
+    "interpretation": "descriptive agreement of correlated methods, not independent evidence"
+  },
+  "composition": {
+    "mi_rank_spearman": 0.8214285714285715,
+    "partial_fraction_row_sum_min": 0.9999999999999999,
+    "partial_fraction_row_sum_max": 1.0000000000000002,
+    "full_mass_fractions_available": false
+  },
+  "parameters": {
+    "DT raw": {
+      "scaling": false,
+      "smote": false,
+      "omit_potential": false,
+      "partial_mass_normalization": false,
+      "classifier": {
+        "ccp_alpha": 0.0,
+        "class_weight": null,
+        "criterion": "gini",
+        "max_depth": 10,
+        "max_features": null,
+        "max_leaf_nodes": null,
+        "min_impurity_decrease": 0.0,
+        "min_samples_leaf": 1,
+        "min_samples_split": 2,
+        "min_weight_fraction_leaf": 0.0,
+        "monotonic_cst": null,
+        "random_state": 42,
+        "splitter": "best"
+      }
+    },
+    "DT scaling": {
+      "scaling": true,
+      "smote": false,
+      "omit_potential": false,
+      "partial_mass_normalization": false,
+      "classifier": {
+        "ccp_alpha": 0.0,
+        "class_weight": null,
+        "criterion": "gini",
+        "max_depth": 10,
+        "max_features": null,
+        "max_leaf_nodes": null,
+        "min_impurity_decrease": 0.0,
+        "min_samples_leaf": 1,
+        "min_samples_split": 2,
+        "min_weight_fraction_leaf": 0.0,
+        "monotonic_cst": null,
+        "random_state": 42,
+        "splitter": "best"
+      }
+    },
+    "DT SMOTE": {
+      "scaling": false,
+      "smote": true,
+      "omit_potential": false,
+      "partial_mass_normalization": false,
+      "classifier": {
+        "ccp_alpha": 0.0,
+        "class_weight": null,
+        "criterion": "gini",
+        "max_depth": 10,
+        "max_features": null,
+        "max_leaf_nodes": null,
+        "min_impurity_decrease": 0.0,
+        "min_samples_leaf": 1,
+        "min_samples_split": 2,
+        "min_weight_fraction_leaf": 0.0,
+        "monotonic_cst": null,
+        "random_state": 42,
+        "splitter": "best"
+      }
+    },
+    "DT scaling+SMOTE": {
+      "scaling": true,
+      "smote": true,
+      "omit_potential": false,
+      "partial_mass_normalization": false,
+      "classifier": {
+        "ccp_alpha": 0.0,
+        "class_weight": null,
+        "criterion": "gini",
+        "max_depth": 10,
+        "max_features": null,
+        "max_leaf_nodes": null,
+        "min_impurity_decrease": 0.0,
+        "min_samples_leaf": 1,
+        "min_samples_split": 2,
+        "min_weight_fraction_leaf": 0.0,
+        "monotonic_cst": null,
+        "random_state": 42,
+        "splitter": "best"
+      }
+    },
+    "DT class weighting": {
+      "scaling": false,
+      "smote": false,
+      "omit_potential": false,
+      "partial_mass_normalization": false,
+      "classifier": {
+        "ccp_alpha": 0.0,
+        "class_weight": "balanced",
+        "criterion": "gini",
+        "max_depth": 10,
+        "max_features": null,
+        "max_leaf_nodes": null,
+        "min_impurity_decrease": 0.0,
+        "min_samples_leaf": 1,
+        "min_samples_split": 2,
+        "min_weight_fraction_leaf": 0.0,
+        "monotonic_cst": null,
+        "random_state": 42,
+        "splitter": "best"
+      }
+    },
+    "DT shallow": {
+      "scaling": false,
+      "smote": false,
+      "omit_potential": false,
+      "partial_mass_normalization": false,
+      "classifier": {
+        "ccp_alpha": 0.0,
+        "class_weight": null,
+        "criterion": "gini",
+        "max_depth": 3,
+        "max_features": null,
+        "max_leaf_nodes": null,
+        "min_impurity_decrease": 0.0,
+        "min_samples_leaf": 1,
+        "min_samples_split": 2,
+        "min_weight_fraction_leaf": 0.0,
+        "monotonic_cst": null,
+        "random_state": 42,
+        "splitter": "best"
+      }
+    },
+    "Random forest": {
+      "scaling": false,
+      "smote": false,
+      "omit_potential": false,
+      "partial_mass_normalization": false,
+      "classifier": {
+        "bootstrap": true,
+        "ccp_alpha": 0.0,
+        "class_weight": "balanced",
+        "criterion": "gini",
+        "max_depth": 10,
+        "max_features": "sqrt",
+        "max_leaf_nodes": null,
+        "max_samples": null,
+        "min_impurity_decrease": 0.0,
+        "min_samples_leaf": 1,
+        "min_samples_split": 2,
+        "min_weight_fraction_leaf": 0.0,
+        "monotonic_cst": null,
+        "n_estimators": 200,
+        "n_jobs": 1,
+        "oob_score": false,
+        "random_state": 42,
+        "verbose": 0,
+        "warm_start": false
+      }
+    },
+    "Gradient boosting": {
+      "scaling": false,
+      "smote": false,
+      "omit_potential": false,
+      "partial_mass_normalization": false,
+      "classifier": {
+        "ccp_alpha": 0.0,
+        "criterion": "friedman_mse",
+        "init": null,
+        "learning_rate": 0.1,
+        "loss": "log_loss",
+        "max_depth": 3,
+        "max_features": null,
+        "max_leaf_nodes": null,
+        "min_impurity_decrease": 0.0,
+        "min_samples_leaf": 1,
+        "min_samples_split": 2,
+        "min_weight_fraction_leaf": 0.0,
+        "n_estimators": 100,
+        "n_iter_no_change": null,
+        "random_state": 42,
+        "subsample": 1.0,
+        "tol": 0.0001,
+        "validation_fraction": 0.1,
+        "verbose": 0,
+        "warm_start": false
+      }
+    },
+    "Logistic L2": {
+      "scaling": true,
+      "smote": false,
+      "omit_potential": false,
+      "partial_mass_normalization": false,
+      "classifier": {
+        "C": 1.0,
+        "class_weight": "balanced",
+        "dual": false,
+        "fit_intercept": true,
+        "intercept_scaling": 1,
+        "l1_ratio": null,
+        "max_iter": 5000,
+        "multi_class": "auto",
+        "n_jobs": null,
+        "penalty": "l2",
+        "random_state": 42,
+        "solver": "lbfgs",
+        "tol": 0.0001,
+        "verbose": 0,
+        "warm_start": false
+      }
+    },
+    "Majority baseline": {
+      "scaling": false,
+      "smote": false,
+      "omit_potential": false,
+      "partial_mass_normalization": false,
+      "classifier": {
+        "constant": null,
+        "random_state": null,
+        "strategy": "most_frequent"
+      }
+    },
+    "DT omit potential": {
+      "scaling": true,
+      "smote": true,
+      "omit_potential": true,
+      "partial_mass_normalization": false,
+      "classifier": {
+        "ccp_alpha": 0.0,
+        "class_weight": null,
+        "criterion": "gini",
+        "max_depth": 10,
+        "max_features": null,
+        "max_leaf_nodes": null,
+        "min_impurity_decrease": 0.0,
+        "min_samples_leaf": 1,
+        "min_samples_split": 2,
+        "min_weight_fraction_leaf": 0.0,
+        "monotonic_cst": null,
+        "random_state": 42,
+        "splitter": "best"
+      }
+    },
+    "DT normalized masses": {
+      "scaling": true,
+      "smote": true,
+      "omit_potential": false,
+      "partial_mass_normalization": true,
+      "classifier": {
+        "ccp_alpha": 0.0,
+        "class_weight": null,
+        "criterion": "gini",
+        "max_depth": 10,
+        "max_features": null,
+        "max_leaf_nodes": null,
+        "min_impurity_decrease": 0.0,
+        "min_samples_leaf": 1,
+        "min_samples_split": 2,
+        "min_weight_fraction_leaf": 0.0,
+        "monotonic_cst": null,
+        "random_state": 42,
+        "splitter": "best"
+      }
+    }
+  }
+}

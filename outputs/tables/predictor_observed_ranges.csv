@@ -1,0 +1,8 @@
+feature,min,max,n_unique
+Oil (mPa.s),3.7,247.0,7.0
+Oil Amount (g),7.25,8.85,4.0
+Surfactant (HLB),4.3,19.8,10.0
+Surfactant Amount (g),1.625,3.75,23.0
+Water-phase potential (V),-0.44,0.456,5.0
+Water Phase Amount (g),0.6,0.8,8.0
+Co-Surfactant (Ratio),0.0,2.0,29.0

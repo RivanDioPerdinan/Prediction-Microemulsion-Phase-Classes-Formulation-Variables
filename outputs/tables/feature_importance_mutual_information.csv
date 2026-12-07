@@ -1,0 +1,8 @@
+feature,score,ranking_scope,ranking_fold_count
+Surfactant (HLB),0.510298194586158,once_on_complete_training_set,0
+Co-Surfactant (Ratio),0.379027062931786,once_on_complete_training_set,0
+Surfactant Amount (g),0.33468421058689946,once_on_complete_training_set,0
+Oil Amount (g),0.24673785595016784,once_on_complete_training_set,0
+Water Phase Amount (g),0.2282679013529354,once_on_complete_training_set,0
+Oil (mPa.s),0.19513637393740035,once_on_complete_training_set,0
+Water-phase potential (V),0.11405106099916162,once_on_complete_training_set,0

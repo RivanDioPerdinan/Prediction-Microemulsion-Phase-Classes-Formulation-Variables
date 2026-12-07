@@ -1,0 +1,11 @@
+{
+  "source_name": "grafik prediksi kelas fasa 19092026.xlsx",
+  "source_sha256": "677ebbcb3136c7ab6c263888d28fa71ac326d9edfcee43ff012cfd9a6b7a1c5f",
+  "checked_values": 60,
+  "matching_values": 60,
+  "legacy_tabs": [
+    "Full Feature Model Performance",
+    "Sheet1"
+  ],
+  "notice": "These tabs contain earlier results; Fig 2 and Fig 4 agree with the revised workflow and are the reference for comparison."
+}

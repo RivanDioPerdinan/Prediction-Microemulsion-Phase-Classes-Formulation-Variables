@@ -1,0 +1,9 @@
+Revised manuscript numeric claim audit
+
+Source: JADS_1703_Revised_Manuscript_Highlighted.docx
+Matching claims: 171/171 at four-decimal precision.
+
+All checked values agree. Use generated results and cite the actual software environment.
+
+Experimental limitations remain: no verified batches, rater agreement, independent thermodynamic labels, or external/prospective validation.
+Code reproduces computational evidence; it cannot supply missing experimental records.

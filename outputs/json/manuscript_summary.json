@@ -1,0 +1,479 @@
+{
+  "workflow": {
+    "random_state": 42,
+    "test_size": 0.2,
+    "cv": "StratifiedKFold(n_splits=5, shuffle=True, random_state=42); no repeats",
+    "top_k_features": 6,
+    "figure_dpi": 600,
+    "grid_search_used": false,
+    "decision_tree_targeted_sensitivity_analysis": true,
+    "decision_tree_max_depth_values_tested": [
+      "3",
+      "5",
+      "7",
+      "10",
+      "None"
+    ],
+    "decision_tree_selected_max_depth": 10,
+    "categorical_encoding_used": false,
+    "smote_scope": "inside training pipelines and cross-validation folds only",
+    "holdout_usage": "final selected-model evaluation plus clearly labelled descriptive post hoc comparisons; never used for feature ranking or model selection"
+  },
+  "dataset_summary": {
+    "dataset_path": "D:\\Perkuliahan\\Tugas Akhir Kuliah\\Revisi Reviewer Prediksi Kelas Fasa\\06122026 - JADS\\microemulsion-ml\\data\\raw_dataset.csv",
+    "required_features": [
+      "Oil (mPa.s)",
+      "Oil Amount (g)",
+      "Surfactant (HLB)",
+      "Surfactant Amount (g)",
+      "Water-phase potential (V)",
+      "Water Phase Amount (g)",
+      "Co-Surfactant (Ratio)"
+    ],
+    "target_column": "phase",
+    "ignored_extra_columns": [],
+    "n_rows_raw": 212,
+    "n_duplicates_raw": 6,
+    "random_state": 42,
+    "n_numeric_equivalent_duplicates_removed": 0,
+    "predictor_identical_groups_with_conflicting_labels": 0,
+    "n_rows_after_cleaning": 206,
+    "n_removed_duplicate_rows": 6,
+    "n_removed_invalid_or_missing_after_duplicate_removal": 0,
+    "class_distribution_cleaned": {
+      "1": 107,
+      "2": 67,
+      "3": 32
+    }
+  },
+  "best_model_training_only_cv": {
+    "model": "DecisionTree + scaling + SMOTE",
+    "accuracy_mean": 0.9085227272727273,
+    "accuracy_std": 0.04793013944021544,
+    "accuracy_ci95": 0.04201261958407125,
+    "precision_macro_mean": 0.9134410687351865,
+    "precision_macro_std": 0.059203552571456534,
+    "precision_macro_ci95": 0.051894201879229634,
+    "recall_macro_mean": 0.874058229352347,
+    "recall_macro_std": 0.05630168036782332,
+    "recall_macro_ci95": 0.049350598743567974,
+    "f1_macro_mean": 0.885326158515013,
+    "f1_macro_std": 0.049968880803988903,
+    "f1_macro_ci95": 0.04379965518102298,
+    "training_time_mean": 0.011619281768798829,
+    "training_time_std": 0.0014823638333488474
+  },
+  "selected_model_holdout_test": {
+    "selected_model": "DecisionTree + scaling + SMOTE",
+    "accuracy": 0.8095238095238095,
+    "precision_macro": 0.8660130718954249,
+    "recall_macro": 0.668109668109668,
+    "f1_macro": 0.6646630601749816,
+    "training_time_seconds": 0.011606693267822266
+  },
+  "holdout_all_models": [
+    {
+      "model": "DecisionTree + scaling + SMOTE",
+      "accuracy": 0.8095238095238095,
+      "precision_macro": 0.8660130718954249,
+      "recall_macro": 0.668109668109668,
+      "f1_macro": 0.6646630601749816,
+      "training_time_seconds": 0.020060300827026367,
+      "evaluation_scope": "descriptive_post_hoc_fixed_holdout_original_configurations"
+    },
+    {
+      "model": "Baseline SVM-linear (no scaling, no SMOTE)",
+      "accuracy": 0.7857142857142857,
+      "precision_macro": 0.8472222222222222,
+      "recall_macro": 0.6847041847041847,
+      "f1_macro": 0.7086956521739131,
+      "training_time_seconds": 0.3359661102294922,
+      "evaluation_scope": "descriptive_post_hoc_fixed_holdout_original_configurations"
+    },
+    {
+      "model": "SVM-rbf + scaling + SMOTE",
+      "accuracy": 0.7619047619047619,
+      "precision_macro": 0.7551353874883286,
+      "recall_macro": 0.7099567099567099,
+      "f1_macro": 0.7216304076019004,
+      "training_time_seconds": 0.036966800689697266,
+      "evaluation_scope": "descriptive_post_hoc_fixed_holdout_original_configurations"
+    },
+    {
+      "model": "KNN + scaling + SMOTE",
+      "accuracy": 0.7380952380952381,
+      "precision_macro": 0.7444444444444445,
+      "recall_macro": 0.7034632034632035,
+      "f1_macro": 0.7049019607843138,
+      "training_time_seconds": 0.018362998962402344,
+      "evaluation_scope": "descriptive_post_hoc_fixed_holdout_original_configurations"
+    },
+    {
+      "model": "Baseline SVM-linear (no scaling, with SMOTE)",
+      "accuracy": 0.7380952380952381,
+      "precision_macro": 0.7150920974450385,
+      "recall_macro": 0.6544011544011543,
+      "f1_macro": 0.663788421852938,
+      "training_time_seconds": 0.8163998126983643,
+      "evaluation_scope": "descriptive_post_hoc_fixed_holdout_original_configurations"
+    },
+    {
+      "model": "SVM-poly + scaling + SMOTE",
+      "accuracy": 0.7142857142857143,
+      "precision_macro": 0.8014354066985646,
+      "recall_macro": 0.5988455988455988,
+      "f1_macro": 0.5952380952380952,
+      "training_time_seconds": 0.03610873222351074,
+      "evaluation_scope": "descriptive_post_hoc_fixed_holdout_original_configurations"
+    },
+    {
+      "model": "SVM-linear + scaling + SMOTE",
+      "accuracy": 0.6428571428571429,
+      "precision_macro": 0.6455733808674985,
+      "recall_macro": 0.5764790764790765,
+      "f1_macro": 0.5904746388617356,
+      "training_time_seconds": 0.024725914001464844,
+      "evaluation_scope": "descriptive_post_hoc_fixed_holdout_original_configurations"
+    },
+    {
+      "model": "GaussianNB + scaling + SMOTE",
+      "accuracy": 0.5714285714285714,
+      "precision_macro": 0.6388888888888888,
+      "recall_macro": 0.5974025974025974,
+      "f1_macro": 0.573529411764706,
+      "training_time_seconds": 0.029444456100463867,
+      "evaluation_scope": "descriptive_post_hoc_fixed_holdout_original_configurations"
+    },
+    {
+      "model": "SVM-sigmoid + scaling + SMOTE",
+      "accuracy": 0.5476190476190477,
+      "precision_macro": 0.38164251207729466,
+      "recall_macro": 0.4437229437229437,
+      "f1_macro": 0.3981981981981982,
+      "training_time_seconds": 0.034363746643066406,
+      "evaluation_scope": "descriptive_post_hoc_fixed_holdout_original_configurations"
+    }
+  ],
+  "top_features": {
+    "Mutual Information": [
+      "Surfactant (HLB)",
+      "Co-Surfactant (Ratio)",
+      "Surfactant Amount (g)",
+      "Oil Amount (g)",
+      "Water Phase Amount (g)",
+      "Oil (mPa.s)"
+    ],
+    "LinearSVC-L1": [
+      "Co-Surfactant (Ratio)",
+      "Surfactant Amount (g)",
+      "Surfactant (HLB)",
+      "Oil (mPa.s)",
+      "Water-phase potential (V)",
+      "Water Phase Amount (g)"
+    ],
+    "LinearSVC-L2": [
+      "Co-Surfactant (Ratio)",
+      "Surfactant Amount (g)",
+      "Surfactant (HLB)",
+      "Oil (mPa.s)",
+      "Water-phase potential (V)",
+      "Water Phase Amount (g)"
+    ],
+    "SHAP Rank 1 (DecisionTree + scaling + SMOTE)": [
+      "Surfactant (HLB)",
+      "Co-Surfactant (Ratio)",
+      "Oil (mPa.s)",
+      "Water-phase potential (V)",
+      "Surfactant Amount (g)",
+      "Oil Amount (g)"
+    ],
+    "SHAP Rank 2 (Baseline SVM-linear (no scaling, with SMOTE))": [
+      "Surfactant (HLB)",
+      "Co-Surfactant (Ratio)",
+      "Water-phase potential (V)",
+      "Oil (mPa.s)",
+      "Oil Amount (g)",
+      "Surfactant Amount (g)"
+    ],
+    "SHAP Rank 3 (Baseline SVM-linear (no scaling, no SMOTE))": [
+      "Surfactant (HLB)",
+      "Co-Surfactant (Ratio)",
+      "Oil (mPa.s)",
+      "Water-phase potential (V)",
+      "Surfactant Amount (g)",
+      "Oil Amount (g)"
+    ]
+  },
+  "feature_ranking_protocol": {
+    "Mutual Information": "once_on_complete_training_set",
+    "LinearSVC-L1": "once_on_complete_training_set",
+    "LinearSVC-L2": "once_on_complete_training_set",
+    "SHAP Rank 1 (DecisionTree + scaling + SMOTE)": "mean_across_five_fixed_training_validation_folds",
+    "SHAP Rank 2 (Baseline SVM-linear (no scaling, with SMOTE))": "mean_across_five_fixed_training_validation_folds",
+    "SHAP Rank 3 (Baseline SVM-linear (no scaling, no SMOTE))": "mean_across_five_fixed_training_validation_folds"
+  },
+  "best_feature_subset_cv_row": {
+    "model": "DecisionTree + scaling + SMOTE",
+    "accuracy_mean": 0.9085227272727273,
+    "accuracy_std": 0.042873785043838944,
+    "accuracy_ci95": 0.03758052954180917,
+    "precision_macro_mean": 0.9033271086212263,
+    "precision_macro_std": 0.06391219499459047,
+    "precision_macro_ci95": 0.05602150893885743,
+    "recall_macro_mean": 0.8813309566250744,
+    "recall_macro_std": 0.0591774465091858,
+    "recall_macro_ci95": 0.051871318906723654,
+    "f1_macro_mean": 0.886844931292367,
+    "f1_macro_std": 0.055957176470302565,
+    "f1_macro_ci95": 0.049048627763286924,
+    "training_time_mean": 0.010139989852905273,
+    "training_time_std": 0.00285896689028714,
+    "feature_method": "SHAP Rank 1 (DecisionTree + scaling + SMOTE)",
+    "selected_features": "Surfactant (HLB); Co-Surfactant (Ratio); Oil (mPa.s); Water-phase potential (V); Surfactant Amount (g); Oil Amount (g)",
+    "ranking_scope": "mean_across_five_fixed_training_validation_folds",
+    "evaluation_scope": "training_only_non_nested_fixed_5fold"
+  },
+  "best_feature_subset_cv_rows_including_ties": [
+    {
+      "model": "DecisionTree + scaling + SMOTE",
+      "accuracy_mean": 0.9085227272727273,
+      "accuracy_std": 0.042873785043838944,
+      "accuracy_ci95": 0.03758052954180917,
+      "precision_macro_mean": 0.9033271086212263,
+      "precision_macro_std": 0.06391219499459047,
+      "precision_macro_ci95": 0.05602150893885743,
+      "recall_macro_mean": 0.8813309566250744,
+      "recall_macro_std": 0.0591774465091858,
+      "recall_macro_ci95": 0.051871318906723654,
+      "f1_macro_mean": 0.886844931292367,
+      "f1_macro_std": 0.055957176470302565,
+      "f1_macro_ci95": 0.049048627763286924,
+      "training_time_mean": 0.010139989852905273,
+      "training_time_std": 0.00285896689028714,
+      "feature_method": "SHAP Rank 1 (DecisionTree + scaling + SMOTE)",
+      "selected_features": "Surfactant (HLB); Co-Surfactant (Ratio); Oil (mPa.s); Water-phase potential (V); Surfactant Amount (g); Oil Amount (g)",
+      "ranking_scope": "mean_across_five_fixed_training_validation_folds",
+      "evaluation_scope": "training_only_non_nested_fixed_5fold"
+    },
+    {
+      "model": "DecisionTree + scaling + SMOTE",
+      "accuracy_mean": 0.9085227272727273,
+      "accuracy_std": 0.042873785043838944,
+      "accuracy_ci95": 0.03758052954180917,
+      "precision_macro_mean": 0.9033271086212263,
+      "precision_macro_std": 0.06391219499459047,
+      "precision_macro_ci95": 0.05602150893885743,
+      "recall_macro_mean": 0.8813309566250744,
+      "recall_macro_std": 0.0591774465091858,
+      "recall_macro_ci95": 0.051871318906723654,
+      "f1_macro_mean": 0.886844931292367,
+      "f1_macro_std": 0.055957176470302565,
+      "f1_macro_ci95": 0.049048627763286924,
+      "training_time_mean": 0.015360736846923828,
+      "training_time_std": 0.0020848968044633663,
+      "feature_method": "SHAP Rank 2 (Baseline SVM-linear (no scaling, with SMOTE))",
+      "selected_features": "Surfactant (HLB); Co-Surfactant (Ratio); Water-phase potential (V); Oil (mPa.s); Oil Amount (g); Surfactant Amount (g)",
+      "ranking_scope": "mean_across_five_fixed_training_validation_folds",
+      "evaluation_scope": "training_only_non_nested_fixed_5fold"
+    },
+    {
+      "model": "DecisionTree + scaling + SMOTE",
+      "accuracy_mean": 0.9085227272727273,
+      "accuracy_std": 0.042873785043838944,
+      "accuracy_ci95": 0.03758052954180917,
+      "precision_macro_mean": 0.9033271086212263,
+      "precision_macro_std": 0.06391219499459047,
+      "precision_macro_ci95": 0.05602150893885743,
+      "recall_macro_mean": 0.8813309566250744,
+      "recall_macro_std": 0.0591774465091858,
+      "recall_macro_ci95": 0.051871318906723654,
+      "f1_macro_mean": 0.886844931292367,
+      "f1_macro_std": 0.055957176470302565,
+      "f1_macro_ci95": 0.049048627763286924,
+      "training_time_mean": 0.009365653991699219,
+      "training_time_std": 0.0026221129141176494,
+      "feature_method": "SHAP Rank 3 (Baseline SVM-linear (no scaling, no SMOTE))",
+      "selected_features": "Surfactant (HLB); Co-Surfactant (Ratio); Oil (mPa.s); Water-phase potential (V); Surfactant Amount (g); Oil Amount (g)",
+      "ranking_scope": "mean_across_five_fixed_training_validation_folds",
+      "evaluation_scope": "training_only_non_nested_fixed_5fold"
+    }
+  ],
+  "best_feature_subset_holdout_rows_including_ties": [
+    {
+      "feature_method": "LinearSVC-L1",
+      "evaluation_scope": "descriptive_post_hoc_fixed_holdout_top_six; not model selection",
+      "selected_features": "Co-Surfactant (Ratio); Surfactant Amount (g); Surfactant (HLB); Oil (mPa.s); Water-phase potential (V); Water Phase Amount (g)",
+      "model": "Baseline SVM-linear (no scaling, no SMOTE)",
+      "accuracy": 0.8095238095238095,
+      "precision_macro": 0.8638888888888889,
+      "recall_macro": 0.7402597402597403,
+      "f1_macro": 0.7734466100283192,
+      "training_time_seconds": 0.13508892059326172
+    },
+    {
+      "feature_method": "LinearSVC-L1",
+      "evaluation_scope": "descriptive_post_hoc_fixed_holdout_top_six; not model selection",
+      "selected_features": "Co-Surfactant (Ratio); Surfactant Amount (g); Surfactant (HLB); Oil (mPa.s); Water-phase potential (V); Water Phase Amount (g)",
+      "model": "GaussianNB + scaling + SMOTE",
+      "accuracy": 0.8095238095238095,
+      "precision_macro": 0.7935606060606061,
+      "recall_macro": 0.7489177489177489,
+      "f1_macro": 0.7616161616161617,
+      "training_time_seconds": 0.009061574935913086
+    },
+    {
+      "feature_method": "LinearSVC-L1",
+      "evaluation_scope": "descriptive_post_hoc_fixed_holdout_top_six; not model selection",
+      "selected_features": "Co-Surfactant (Ratio); Surfactant Amount (g); Surfactant (HLB); Oil (mPa.s); Water-phase potential (V); Water Phase Amount (g)",
+      "model": "DecisionTree + scaling + SMOTE",
+      "accuracy": 0.8095238095238095,
+      "precision_macro": 0.8660130718954249,
+      "recall_macro": 0.668109668109668,
+      "f1_macro": 0.6646630601749816,
+      "training_time_seconds": 0.0070116519927978516
+    },
+    {
+      "feature_method": "LinearSVC-L2",
+      "evaluation_scope": "descriptive_post_hoc_fixed_holdout_top_six; not model selection",
+      "selected_features": "Co-Surfactant (Ratio); Surfactant Amount (g); Surfactant (HLB); Oil (mPa.s); Water-phase potential (V); Water Phase Amount (g)",
+      "model": "Baseline SVM-linear (no scaling, no SMOTE)",
+      "accuracy": 0.8095238095238095,
+      "precision_macro": 0.8638888888888889,
+      "recall_macro": 0.7402597402597403,
+      "f1_macro": 0.7734466100283192,
+      "training_time_seconds": 0.1259312629699707
+    },
+    {
+      "feature_method": "LinearSVC-L2",
+      "evaluation_scope": "descriptive_post_hoc_fixed_holdout_top_six; not model selection",
+      "selected_features": "Co-Surfactant (Ratio); Surfactant Amount (g); Surfactant (HLB); Oil (mPa.s); Water-phase potential (V); Water Phase Amount (g)",
+      "model": "GaussianNB + scaling + SMOTE",
+      "accuracy": 0.8095238095238095,
+      "precision_macro": 0.7935606060606061,
+      "recall_macro": 0.7489177489177489,
+      "f1_macro": 0.7616161616161617,
+      "training_time_seconds": 0.009654045104980469
+    },
+    {
+      "feature_method": "LinearSVC-L2",
+      "evaluation_scope": "descriptive_post_hoc_fixed_holdout_top_six; not model selection",
+      "selected_features": "Co-Surfactant (Ratio); Surfactant Amount (g); Surfactant (HLB); Oil (mPa.s); Water-phase potential (V); Water Phase Amount (g)",
+      "model": "DecisionTree + scaling + SMOTE",
+      "accuracy": 0.8095238095238095,
+      "precision_macro": 0.8660130718954249,
+      "recall_macro": 0.668109668109668,
+      "f1_macro": 0.6646630601749816,
+      "training_time_seconds": 0.0050106048583984375
+    },
+    {
+      "feature_method": "Mutual Information",
+      "evaluation_scope": "descriptive_post_hoc_fixed_holdout_top_six; not model selection",
+      "selected_features": "Surfactant (HLB); Co-Surfactant (Ratio); Surfactant Amount (g); Oil Amount (g); Water Phase Amount (g); Oil (mPa.s)",
+      "model": "KNN + scaling + SMOTE",
+      "accuracy": 0.8095238095238095,
+      "precision_macro": 0.7861111111111111,
+      "recall_macro": 0.7950937950937952,
+      "f1_macro": 0.7779503105590062,
+      "training_time_seconds": 0.006432294845581055
+    },
+    {
+      "feature_method": "SHAP Rank 1 (DecisionTree + scaling + SMOTE)",
+      "evaluation_scope": "descriptive_post_hoc_fixed_holdout_top_six; not model selection",
+      "selected_features": "Surfactant (HLB); Co-Surfactant (Ratio); Oil (mPa.s); Water-phase potential (V); Surfactant Amount (g); Oil Amount (g)",
+      "model": "GaussianNB + scaling + SMOTE",
+      "accuracy": 0.8095238095238095,
+      "precision_macro": 0.7935606060606061,
+      "recall_macro": 0.7489177489177489,
+      "f1_macro": 0.7616161616161617,
+      "training_time_seconds": 0.006561994552612305
+    },
+    {
+      "feature_method": "SHAP Rank 1 (DecisionTree + scaling + SMOTE)",
+      "evaluation_scope": "descriptive_post_hoc_fixed_holdout_top_six; not model selection",
+      "selected_features": "Surfactant (HLB); Co-Surfactant (Ratio); Oil (mPa.s); Water-phase potential (V); Surfactant Amount (g); Oil Amount (g)",
+      "model": "KNN + scaling + SMOTE",
+      "accuracy": 0.8095238095238095,
+      "precision_macro": 0.8660130718954249,
+      "recall_macro": 0.668109668109668,
+      "f1_macro": 0.6646630601749816,
+      "training_time_seconds": 0.010061264038085938
+    },
+    {
+      "feature_method": "SHAP Rank 1 (DecisionTree + scaling + SMOTE)",
+      "evaluation_scope": "descriptive_post_hoc_fixed_holdout_top_six; not model selection",
+      "selected_features": "Surfactant (HLB); Co-Surfactant (Ratio); Oil (mPa.s); Water-phase potential (V); Surfactant Amount (g); Oil Amount (g)",
+      "model": "DecisionTree + scaling + SMOTE",
+      "accuracy": 0.8095238095238095,
+      "precision_macro": 0.8660130718954249,
+      "recall_macro": 0.668109668109668,
+      "f1_macro": 0.6646630601749816,
+      "training_time_seconds": 0.010339975357055664
+    },
+    {
+      "feature_method": "SHAP Rank 2 (Baseline SVM-linear (no scaling, with SMOTE))",
+      "evaluation_scope": "descriptive_post_hoc_fixed_holdout_top_six; not model selection",
+      "selected_features": "Surfactant (HLB); Co-Surfactant (Ratio); Water-phase potential (V); Oil (mPa.s); Oil Amount (g); Surfactant Amount (g)",
+      "model": "GaussianNB + scaling + SMOTE",
+      "accuracy": 0.8095238095238095,
+      "precision_macro": 0.7935606060606061,
+      "recall_macro": 0.7489177489177489,
+      "f1_macro": 0.7616161616161617,
+      "training_time_seconds": 0.012917041778564453
+    },
+    {
+      "feature_method": "SHAP Rank 2 (Baseline SVM-linear (no scaling, with SMOTE))",
+      "evaluation_scope": "descriptive_post_hoc_fixed_holdout_top_six; not model selection",
+      "selected_features": "Surfactant (HLB); Co-Surfactant (Ratio); Water-phase potential (V); Oil (mPa.s); Oil Amount (g); Surfactant Amount (g)",
+      "model": "KNN + scaling + SMOTE",
+      "accuracy": 0.8095238095238095,
+      "precision_macro": 0.8660130718954249,
+      "recall_macro": 0.668109668109668,
+      "f1_macro": 0.6646630601749816,
+      "training_time_seconds": 0.010037660598754883
+    },
+    {
+      "feature_method": "SHAP Rank 2 (Baseline SVM-linear (no scaling, with SMOTE))",
+      "evaluation_scope": "descriptive_post_hoc_fixed_holdout_top_six; not model selection",
+      "selected_features": "Surfactant (HLB); Co-Surfactant (Ratio); Water-phase potential (V); Oil (mPa.s); Oil Amount (g); Surfactant Amount (g)",
+      "model": "DecisionTree + scaling + SMOTE",
+      "accuracy": 0.8095238095238095,
+      "precision_macro": 0.8660130718954249,
+      "recall_macro": 0.668109668109668,
+      "f1_macro": 0.6646630601749816,
+      "training_time_seconds": 0.016502857208251953
+    },
+    {
+      "feature_method": "SHAP Rank 3 (Baseline SVM-linear (no scaling, no SMOTE))",
+      "evaluation_scope": "descriptive_post_hoc_fixed_holdout_top_six; not model selection",
+      "selected_features": "Surfactant (HLB); Co-Surfactant (Ratio); Oil (mPa.s); Water-phase potential (V); Surfactant Amount (g); Oil Amount (g)",
+      "model": "GaussianNB + scaling + SMOTE",
+      "accuracy": 0.8095238095238095,
+      "precision_macro": 0.7935606060606061,
+      "recall_macro": 0.7489177489177489,
+      "f1_macro": 0.7616161616161617,
+      "training_time_seconds": 0.006641864776611328
+    },
+    {
+      "feature_method": "SHAP Rank 3 (Baseline SVM-linear (no scaling, no SMOTE))",
+      "evaluation_scope": "descriptive_post_hoc_fixed_holdout_top_six; not model selection",
+      "selected_features": "Surfactant (HLB); Co-Surfactant (Ratio); Oil (mPa.s); Water-phase potential (V); Surfactant Amount (g); Oil Amount (g)",
+      "model": "KNN + scaling + SMOTE",
+      "accuracy": 0.8095238095238095,
+      "precision_macro": 0.8660130718954249,
+      "recall_macro": 0.668109668109668,
+      "f1_macro": 0.6646630601749816,
+      "training_time_seconds": 0.007386684417724609
+    },
+    {
+      "feature_method": "SHAP Rank 3 (Baseline SVM-linear (no scaling, no SMOTE))",
+      "evaluation_scope": "descriptive_post_hoc_fixed_holdout_top_six; not model selection",
+      "selected_features": "Surfactant (HLB); Co-Surfactant (Ratio); Oil (mPa.s); Water-phase potential (V); Surfactant Amount (g); Oil Amount (g)",
+      "model": "DecisionTree + scaling + SMOTE",
+      "accuracy": 0.8095238095238095,
+      "precision_macro": 0.8660130718954249,
+      "recall_macro": 0.668109668109668,
+      "f1_macro": 0.6646630601749816,
+      "training_time_seconds": 0.005017518997192383
+    }
+  ]
+}

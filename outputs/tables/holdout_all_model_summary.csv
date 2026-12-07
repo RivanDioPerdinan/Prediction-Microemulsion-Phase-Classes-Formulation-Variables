@@ -1,0 +1,10 @@
+model,accuracy,precision_macro,recall_macro,f1_macro,training_time_seconds,evaluation_scope
+DecisionTree + scaling + SMOTE,0.8095238095238095,0.8660130718954249,0.668109668109668,0.6646630601749816,0.020060300827026367,descriptive_post_hoc_fixed_holdout_original_configurations
+"Baseline SVM-linear (no scaling, no SMOTE)",0.7857142857142857,0.8472222222222222,0.6847041847041847,0.7086956521739131,0.3359661102294922,descriptive_post_hoc_fixed_holdout_original_configurations
+SVM-rbf + scaling + SMOTE,0.7619047619047619,0.7551353874883286,0.7099567099567099,0.7216304076019004,0.036966800689697266,descriptive_post_hoc_fixed_holdout_original_configurations
+KNN + scaling + SMOTE,0.7380952380952381,0.7444444444444445,0.7034632034632035,0.7049019607843138,0.018362998962402344,descriptive_post_hoc_fixed_holdout_original_configurations
+"Baseline SVM-linear (no scaling, with SMOTE)",0.7380952380952381,0.7150920974450385,0.6544011544011543,0.663788421852938,0.8163998126983643,descriptive_post_hoc_fixed_holdout_original_configurations
+SVM-poly + scaling + SMOTE,0.7142857142857143,0.8014354066985646,0.5988455988455988,0.5952380952380952,0.03610873222351074,descriptive_post_hoc_fixed_holdout_original_configurations
+SVM-linear + scaling + SMOTE,0.6428571428571429,0.6455733808674985,0.5764790764790765,0.5904746388617356,0.024725914001464844,descriptive_post_hoc_fixed_holdout_original_configurations
+GaussianNB + scaling + SMOTE,0.5714285714285714,0.6388888888888888,0.5974025974025974,0.573529411764706,0.029444456100463867,descriptive_post_hoc_fixed_holdout_original_configurations
+SVM-sigmoid + scaling + SMOTE,0.5476190476190477,0.38164251207729466,0.4437229437229437,0.3981981981981982,0.034363746643066406,descriptive_post_hoc_fixed_holdout_original_configurations

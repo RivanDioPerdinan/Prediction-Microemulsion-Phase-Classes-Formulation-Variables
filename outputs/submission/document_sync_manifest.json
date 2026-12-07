@@ -1,0 +1,16 @@
+{
+  "original_documents_modified": false,
+  "source_document_hashes": {
+    "JADS_1703_Revised_Manuscript_Clean.docx": "c012da9bc46a46bd77d6cb37f34173e1dae670ce78380f7b7af7cfe4e4538f1a",
+    "JADS_1703_Revised_Manuscript_Highlighted.docx": "a32ebfcef9af6e7845126cb3b23354a7ce0178e0a838fc0ded301c34045be828",
+    "JADS_1703_Response_to_Reviewers.docx": "e2ea1b835b23f3d6ab175ebe9f15b083941d8384a3fe59eb04b023df22a0064e"
+  },
+  "abstract_whitespace_word_count": 272,
+  "documents": {
+    "JADS_1703_Revised_Manuscript_Clean.docx": "91b54fa77ad162bcc4a22a73d4e28bae926c9e385bef11059e68e34c70f2bf50",
+    "JADS_1703_Revised_Manuscript_Highlighted.docx": "d7e09be0dca2fb94954e97b4bb3fd22893963fe6c8e5fc880c8974e3952f0d7a",
+    "JADS_1703_Response_to_Reviewers.docx": "d2832017002e389523e4124eb4ca5f40cb88626ad4a3c86fe29defaa5ee5e912"
+  },
+  "source_of_numeric_values": "Computed outputs/manuscript/tables and outputs/manuscript/figures",
+  "external_archive_status": "Provided archive URL retained as authors' reference; revision package is local and no upload is claimed."
+}

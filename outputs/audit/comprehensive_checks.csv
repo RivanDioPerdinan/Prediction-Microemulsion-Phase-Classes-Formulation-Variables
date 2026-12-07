@@ -1,0 +1,406 @@
+category,item,passed,detail
+table_integrity,tables\baseline_svm_linear_no_scaling_with_without_smote.csv,True,"2 rows, 30 columns; no infinite numeric values"
+table_integrity,tables\baseline_svm_linear_no_scaling_with_without_smote_fold_results.csv,True,"10 rows, 14 columns; no infinite numeric values"
+table_integrity,tables\class_prior_sensitivity.csv,True,"3 rows, 6 columns; no infinite numeric values"
+table_integrity,tables\cleaned_dataset_used_for_modeling.csv,True,"206 rows, 8 columns; no infinite numeric values"
+table_integrity,tables\composition_mi_rank_sensitivity.csv,True,"7 rows, 5 columns; no infinite numeric values"
+table_integrity,tables\cv_model_fold_results_training_only.csv,True,"45 rows, 12 columns; no infinite numeric values"
+table_integrity,tables\cv_model_oof_predictions_training_only.csv,True,"1476 rows, 5 columns; no infinite numeric values"
+table_integrity,tables\cv_model_summary_training_only.csv,True,"9 rows, 15 columns; no infinite numeric values"
+table_integrity,tables\decision_tree_depth_limited_max_depth_10_full_training_structure_summary.csv,True,"1 rows, 5 columns; no infinite numeric values"
+table_integrity,tables\decision_tree_depth_limited_max_depth_10_full_training_terminal_nodes.csv,True,"18 rows, 10 columns; no infinite numeric values"
+table_integrity,tables\decision_tree_depth_limited_max_depth_10_holdout_classwise_metrics.csv,True,"5 rows, 5 columns; no infinite numeric values"
+table_integrity,tables\decision_tree_depth_limited_max_depth_10_holdout_confusion_matrix.csv,True,"3 rows, 4 columns; no infinite numeric values"
+table_integrity,tables\decision_tree_learning_curve.csv,True,"5 rows, 7 columns; no infinite numeric values"
+table_integrity,tables\decision_tree_max_depth_sensitivity.csv,True,"5 rows, 12 columns; no infinite numeric values"
+table_integrity,tables\decision_tree_pruning_cv_fold_results.csv,True,"10 rows, 15 columns; no infinite numeric values"
+table_integrity,tables\decision_tree_pruning_sensitivity.csv,True,"2 rows, 16 columns; no infinite numeric values"
+table_integrity,tables\decision_tree_unrestricted_max_depth_None_full_training_structure_summary.csv,True,"1 rows, 5 columns; no infinite numeric values"
+table_integrity,tables\decision_tree_unrestricted_max_depth_None_full_training_terminal_nodes.csv,True,"18 rows, 10 columns; no infinite numeric values"
+table_integrity,tables\decision_tree_unrestricted_max_depth_None_holdout_classwise_metrics.csv,True,"5 rows, 5 columns; no infinite numeric values"
+table_integrity,tables\decision_tree_unrestricted_max_depth_None_holdout_confusion_matrix.csv,True,"3 rows, 4 columns; no infinite numeric values"
+table_integrity,tables\feature_importance_linearsvc_l1.csv,True,"7 rows, 4 columns; no infinite numeric values"
+table_integrity,tables\feature_importance_linearsvc_l2.csv,True,"7 rows, 4 columns; no infinite numeric values"
+table_integrity,tables\feature_importance_mutual_information.csv,True,"7 rows, 4 columns; no infinite numeric values"
+table_integrity,tables\feature_importance_shap_rank_1_decisiontree_plus_scaling_plus_smote.csv,True,"7 rows, 4 columns; no infinite numeric values"
+table_integrity,tables\feature_importance_shap_rank_2_baseline_svm_linear_no_scaling_with_smote.csv,True,"7 rows, 4 columns; no infinite numeric values"
+table_integrity,tables\feature_importance_shap_rank_3_baseline_svm_linear_no_scaling_no_smote.csv,True,"7 rows, 4 columns; no infinite numeric values"
+table_integrity,tables\feature_rank_matrix.csv,True,"7 rows, 7 columns; no infinite numeric values"
+table_integrity,tables\feature_rank_spearman.csv,True,"6 rows, 7 columns; no infinite numeric values"
+table_integrity,tables\feature_subset_model_comparison_holdout.csv,True,"54 rows, 9 columns; no infinite numeric values"
+table_integrity,tables\feature_subset_model_comparison_training_only.csv,True,"54 rows, 19 columns; no infinite numeric values"
+table_integrity,tables\feature_subset_model_fold_results_training_only.csv,True,"270 rows, 16 columns; no infinite numeric values"
+table_integrity,tables\holdout_all_model_summary.csv,True,"9 rows, 7 columns; no infinite numeric values"
+table_integrity,tables\holdout_bootstrap_ci_stratified.csv,True,"7 rows, 4 columns; no infinite numeric values"
+table_integrity,tables\holdout_classwise_exact_intervals.csv,True,"3 rows, 12 columns; no infinite numeric values"
+table_integrity,tables\holdout_classwise_metrics.csv,True,"5 rows, 5 columns; no infinite numeric values"
+table_integrity,tables\holdout_confusion_matrix.csv,True,"3 rows, 4 columns; no infinite numeric values"
+table_integrity,tables\holdout_confusion_matrix_baseline_svm_linear_no_scaling_no_smote.csv,True,"3 rows, 4 columns; no infinite numeric values"
+table_integrity,tables\holdout_confusion_matrix_baseline_svm_linear_no_scaling_with_smote.csv,True,"3 rows, 4 columns; no infinite numeric values"
+table_integrity,tables\holdout_confusion_matrix_decisiontree_plus_scaling_plus_smote.csv,True,"3 rows, 4 columns; no infinite numeric values"
+table_integrity,tables\holdout_confusion_matrix_gaussiannb_plus_scaling_plus_smote.csv,True,"3 rows, 4 columns; no infinite numeric values"
+table_integrity,tables\holdout_confusion_matrix_knn_plus_scaling_plus_smote.csv,True,"3 rows, 4 columns; no infinite numeric values"
+table_integrity,tables\holdout_confusion_matrix_svm_linear_plus_scaling_plus_smote.csv,True,"3 rows, 4 columns; no infinite numeric values"
+table_integrity,tables\holdout_confusion_matrix_svm_poly_plus_scaling_plus_smote.csv,True,"3 rows, 4 columns; no infinite numeric values"
+table_integrity,tables\holdout_confusion_matrix_svm_rbf_plus_scaling_plus_smote.csv,True,"3 rows, 4 columns; no infinite numeric values"
+table_integrity,tables\holdout_confusion_matrix_svm_sigmoid_plus_scaling_plus_smote.csv,True,"3 rows, 4 columns; no infinite numeric values"
+table_integrity,tables\holdout_selected_model_classwise_report.csv,True,"5 rows, 5 columns; no infinite numeric values"
+table_integrity,tables\holdout_selected_model_confusion_matrix_counts.csv,True,"3 rows, 4 columns; no infinite numeric values"
+table_integrity,tables\holdout_selected_model_predictions.csv,True,"42 rows, 3 columns; no infinite numeric values"
+table_integrity,tables\holdout_selected_model_summary.csv,True,"1 rows, 6 columns; no infinite numeric values"
+table_integrity,tables\original_model_selection_metric_sensitivity.csv,True,"3 rows, 4 columns; no infinite numeric values"
+table_integrity,tables\predictor_observed_ranges.csv,True,"7 rows, 4 columns; no infinite numeric values"
+table_integrity,tables\predictor_spearman_correlations.csv,True,"7 rows, 8 columns; no infinite numeric values"
+table_integrity,tables\proxy_group_membership.csv,True,"206 rows, 3 columns; no infinite numeric values"
+table_integrity,tables\reviewer_comment_coverage.csv,True,"23 rows, 8 columns; no infinite numeric values"
+table_integrity,tables\reviewer_group_cv_assignments.csv,True,"1640 rows, 7 columns; no infinite numeric values"
+table_integrity,tables\reviewer_group_cv_fold_results.csv,True,"400 rows, 12 columns; no infinite numeric values"
+table_integrity,tables\reviewer_group_cv_predictions.csv,True,"13120 rows, 7 columns; no infinite numeric values"
+table_integrity,tables\reviewer_group_model_rank_variability.csv,True,"8 rows, 5 columns; no infinite numeric values"
+table_integrity,tables\reviewer_table7_training_cv.csv,True,"12 rows, 11 columns; no infinite numeric values"
+table_integrity,tables\reviewer_table8_proxy_group_cv.csv,True,"8 rows, 11 columns; no infinite numeric values"
+table_integrity,tables\reviewer_training_cv_assignments.csv,True,"164 rows, 7 columns; no infinite numeric values"
+table_integrity,tables\reviewer_training_cv_fold_results.csv,True,"60 rows, 11 columns; no infinite numeric values"
+table_integrity,tables\reviewer_training_cv_predictions.csv,True,"1968 rows, 7 columns; no infinite numeric values"
+table_integrity,tables\revision_claim_comparison.csv,True,"171 rows, 5 columns; no infinite numeric values"
+table_integrity,tables\selected_decision_tree_structure_summary.csv,True,"1 rows, 5 columns; no infinite numeric values"
+table_integrity,tables\selected_decision_tree_terminal_nodes.csv,True,"18 rows, 10 columns; no infinite numeric values"
+table_integrity,tables\shap_dependence_hlb_oof_values.csv,True,"164 rows, 7 columns; no infinite numeric values"
+table_integrity,tables\shap_hlb_level_summary.csv,True,"30 rows, 5 columns; no infinite numeric values"
+table_integrity,tables\smote_feature_range_summary.csv,True,"14 rows, 15 columns; no infinite numeric values"
+table_integrity,tables\smote_feature_ranges_5folds.csv,True,"70 rows, 14 columns; no infinite numeric values"
+table_integrity,tables\smote_feature_ranges_full_training.csv,True,"14 rows, 14 columns; no infinite numeric values"
+table_integrity,tables\smote_fold_distribution_summary.csv,True,"3 rows, 7 columns; no infinite numeric values"
+table_integrity,tables\smote_fold_distributions.csv,True,"5 rows, 8 columns; no infinite numeric values"
+table_integrity,tables\smote_sensitivity_with_without.csv,True,"16 rows, 21 columns; no infinite numeric values"
+table_integrity,tables\smote_sensitivity_with_without_fold_results.csv,True,"80 rows, 14 columns; no infinite numeric values"
+table_integrity,tables\source_workbook_figure_comparison.csv,True,"60 rows, 6 columns; no infinite numeric values"
+table_integrity,tables\train_test_split_sensitivity_50seeds_raw.csv,True,"150 rows, 9 columns; no infinite numeric values"
+table_integrity,tables\train_test_split_sensitivity_50seeds_summary.csv,True,"3 rows, 29 columns; no infinite numeric values"
+table_integrity,tables\training_partial_mass_normalized.csv,True,"164 rows, 8 columns; no infinite numeric values"
+table_integrity,manuscript\tables\table_1.csv,True,"8 rows, 2 columns; no infinite numeric values"
+table_integrity,manuscript\tables\table_2.csv,True,"9 rows, 5 columns; no infinite numeric values"
+table_integrity,manuscript\tables\table_3.csv,True,"9 rows, 5 columns; no infinite numeric values"
+table_integrity,manuscript\tables\table_4.csv,True,"7 rows, 3 columns; no infinite numeric values"
+table_integrity,manuscript\tables\table_5.csv,True,"6 rows, 2 columns; no infinite numeric values"
+table_integrity,manuscript\tables\table_6.csv,True,"7 rows, 5 columns; no infinite numeric values"
+table_integrity,manuscript\tables\table_7.csv,True,"12 rows, 5 columns; no infinite numeric values"
+table_integrity,manuscript\tables\table_8.csv,True,"8 rows, 4 columns; no infinite numeric values"
+figure_integrity,figures\cv_all_feature_model_comparison.png,True,"7145x4726; DPI (599.9988, 599.9988); nonblank pixels"
+figure_integrity,figures\decision_tree_learning_curve_max_depth_10.png,True,"4138x2926; DPI (599.9988, 599.9988); nonblank pixels"
+figure_integrity,figures\decision_tree_max_depth_sensitivity.png,True,"4138x2928; DPI (599.9988, 599.9988); nonblank pixels"
+figure_integrity,figures\feature_importance_linearsvc_l1.png,True,"5340x3225; DPI (599.9988, 599.9988); nonblank pixels"
+figure_integrity,figures\feature_importance_linearsvc_l2.png,True,"5340x3225; DPI (599.9988, 599.9988); nonblank pixels"
+figure_integrity,figures\feature_importance_mutual_information.png,True,"5341x3225; DPI (599.9988, 599.9988); nonblank pixels"
+figure_integrity,figures\feature_importance_shap_rank_1_decisiontree_plus_scaling_plus_smote.png,True,"5340x3225; DPI (599.9988, 599.9988); nonblank pixels"
+figure_integrity,figures\feature_importance_shap_rank_2_baseline_svm_linear_no_scaling_with_smote.png,True,"5471x3225; DPI (599.9988, 599.9988); nonblank pixels"
+figure_integrity,figures\feature_importance_shap_rank_3_baseline_svm_linear_no_scaling_no_smote.png,True,"5427x3225; DPI (599.9988, 599.9988); nonblank pixels"
+figure_integrity,figures\figure5_hlb_discrete_oof.png,True,"9538x2979; DPI (599.9988, 599.9988); nonblank pixels"
+figure_integrity,figures\holdout_all_model_comparison.png,True,"8342x4726; DPI (599.9988, 599.9988); nonblank pixels"
+figure_integrity,figures\holdout_all_model_comparison_with_table.png,True,"7865x4866; DPI (599.9988, 599.9988); nonblank pixels"
+figure_integrity,figures\holdout_selected_model_confusion_matrix.png,True,"3452x2926; DPI (599.9988, 599.9988); nonblank pixels"
+figure_integrity,figures\shap_dependence_hlb_phase1.png,True,"5338x2941; DPI (599.9988, 599.9988); nonblank pixels"
+figure_integrity,figures\shap_dependence_hlb_phase2.png,True,"5338x2941; DPI (599.9988, 599.9988); nonblank pixels"
+figure_integrity,figures\shap_dependence_hlb_phase3.png,True,"5337x2941; DPI (599.9988, 599.9988); nonblank pixels"
+figure_integrity,figures\subset_cv_comparison_linearsvc_l1.png,True,"7147x4713; DPI (599.9988, 599.9988); nonblank pixels"
+figure_integrity,figures\subset_cv_comparison_linearsvc_l2.png,True,"7147x4713; DPI (599.9988, 599.9988); nonblank pixels"
+figure_integrity,figures\subset_cv_comparison_mutual_information.png,True,"7142x4713; DPI (599.9988, 599.9988); nonblank pixels"
+figure_integrity,figures\subset_cv_comparison_shap_rank_1_decisiontree_plus_scaling_plus_smote.png,True,"7142x4713; DPI (599.9988, 599.9988); nonblank pixels"
+figure_integrity,figures\subset_cv_comparison_shap_rank_2_baseline_svm_linear_no_scaling_with_smote.png,True,"7142x4713; DPI (599.9988, 599.9988); nonblank pixels"
+figure_integrity,figures\subset_cv_comparison_shap_rank_3_baseline_svm_linear_no_scaling_no_smote.png,True,"7142x4713; DPI (599.9988, 599.9988); nonblank pixels"
+figure_integrity,figures\subset_holdout_comparison_linearsvc_l1.png,True,"7142x4726; DPI (599.9988, 599.9988); nonblank pixels"
+figure_integrity,figures\subset_holdout_comparison_linearsvc_l2.png,True,"7142x4726; DPI (599.9988, 599.9988); nonblank pixels"
+figure_integrity,figures\subset_holdout_comparison_mutual_information.png,True,"7142x4726; DPI (599.9988, 599.9988); nonblank pixels"
+figure_integrity,figures\subset_holdout_comparison_shap_rank_1_decisiontree_plus_scaling_plus_smote.png,True,"7142x4726; DPI (599.9988, 599.9988); nonblank pixels"
+figure_integrity,figures\subset_holdout_comparison_shap_rank_2_baseline_svm_linear_no_scaling_with_smote.png,True,"7207x4726; DPI (599.9988, 599.9988); nonblank pixels"
+figure_integrity,figures\subset_holdout_comparison_shap_rank_3_baseline_svm_linear_no_scaling_no_smote.png,True,"7163x4726; DPI (599.9988, 599.9988); nonblank pixels"
+figure_integrity,manuscript\figures\figure_1_workflow.png,True,"3468x3030; DPI (599.9988, 599.9988); nonblank pixels"
+figure_integrity,manuscript\figures\figure_2_training_cv.png,True,"4257x2689; DPI (599.9988, 599.9988); nonblank pixels"
+figure_integrity,manuscript\figures\figure_3_holdout_confusion.png,True,"3022x2454; DPI (599.9988, 599.9988); nonblank pixels"
+figure_integrity,manuscript\figures\figure_4_feature_rankings.png,True,"4326x4868; DPI (599.9988, 599.9988); nonblank pixels"
+figure_integrity,manuscript\figures\figure_5_hlb_oof.png,True,"4254x3903; DPI (599.9988, 599.9988); nonblank pixels"
+json_integrity,artifact_manifest.json,True,
+json_integrity,manuscript_summary.json,True,
+json_integrity,model_configurations.json,True,
+json_integrity,package_versions.json,True,
+json_integrity,reviewer_analysis_metadata.json,True,
+json_integrity,revision_claim_audit.json,True,
+json_integrity,run_metadata.json,True,
+json_integrity,source_workbook_audit.json,True,
+json_integrity,train_test_split_summary.json,True,
+text_integrity,data_dictionary.csv,True,
+text_integrity,protocol_summary.txt,True,
+text_integrity,snippets\manuscript_ready_numbers_and_response_text.txt,True,
+text_integrity,snippets\methods_software_reconciliation.txt,True,
+text_integrity,snippets\reviewer_results_summary.txt,True,
+text_integrity,snippets\revision_claim_audit.txt,True,
+text_integrity,snippets\smote_reviewer_response_5fold.txt,True,
+primary_oof,coverage,True,
+primary_oof,"('Baseline SVM-linear (no scaling, no SMOTE)', np.int64(1))",True,
+primary_oof,"('Baseline SVM-linear (no scaling, no SMOTE)', np.int64(2))",True,
+primary_oof,"('Baseline SVM-linear (no scaling, no SMOTE)', np.int64(3))",True,
+primary_oof,"('Baseline SVM-linear (no scaling, no SMOTE)', np.int64(4))",True,
+primary_oof,"('Baseline SVM-linear (no scaling, no SMOTE)', np.int64(5))",True,
+primary_oof,"('Baseline SVM-linear (no scaling, with SMOTE)', np.int64(1))",True,
+primary_oof,"('Baseline SVM-linear (no scaling, with SMOTE)', np.int64(2))",True,
+primary_oof,"('Baseline SVM-linear (no scaling, with SMOTE)', np.int64(3))",True,
+primary_oof,"('Baseline SVM-linear (no scaling, with SMOTE)', np.int64(4))",True,
+primary_oof,"('Baseline SVM-linear (no scaling, with SMOTE)', np.int64(5))",True,
+primary_oof,"('DecisionTree + scaling + SMOTE', np.int64(1))",True,
+primary_oof,"('DecisionTree + scaling + SMOTE', np.int64(2))",True,
+primary_oof,"('DecisionTree + scaling + SMOTE', np.int64(3))",True,
+primary_oof,"('DecisionTree + scaling + SMOTE', np.int64(4))",True,
+primary_oof,"('DecisionTree + scaling + SMOTE', np.int64(5))",True,
+primary_oof,"('GaussianNB + scaling + SMOTE', np.int64(1))",True,
+primary_oof,"('GaussianNB + scaling + SMOTE', np.int64(2))",True,
+primary_oof,"('GaussianNB + scaling + SMOTE', np.int64(3))",True,
+primary_oof,"('GaussianNB + scaling + SMOTE', np.int64(4))",True,
+primary_oof,"('GaussianNB + scaling + SMOTE', np.int64(5))",True,
+primary_oof,"('KNN + scaling + SMOTE', np.int64(1))",True,
+primary_oof,"('KNN + scaling + SMOTE', np.int64(2))",True,
+primary_oof,"('KNN + scaling + SMOTE', np.int64(3))",True,
+primary_oof,"('KNN + scaling + SMOTE', np.int64(4))",True,
+primary_oof,"('KNN + scaling + SMOTE', np.int64(5))",True,
+primary_oof,"('SVM-linear + scaling + SMOTE', np.int64(1))",True,
+primary_oof,"('SVM-linear + scaling + SMOTE', np.int64(2))",True,
+primary_oof,"('SVM-linear + scaling + SMOTE', np.int64(3))",True,
+primary_oof,"('SVM-linear + scaling + SMOTE', np.int64(4))",True,
+primary_oof,"('SVM-linear + scaling + SMOTE', np.int64(5))",True,
+primary_oof,"('SVM-poly + scaling + SMOTE', np.int64(1))",True,
+primary_oof,"('SVM-poly + scaling + SMOTE', np.int64(2))",True,
+primary_oof,"('SVM-poly + scaling + SMOTE', np.int64(3))",True,
+primary_oof,"('SVM-poly + scaling + SMOTE', np.int64(4))",True,
+primary_oof,"('SVM-poly + scaling + SMOTE', np.int64(5))",True,
+primary_oof,"('SVM-rbf + scaling + SMOTE', np.int64(1))",True,
+primary_oof,"('SVM-rbf + scaling + SMOTE', np.int64(2))",True,
+primary_oof,"('SVM-rbf + scaling + SMOTE', np.int64(3))",True,
+primary_oof,"('SVM-rbf + scaling + SMOTE', np.int64(4))",True,
+primary_oof,"('SVM-rbf + scaling + SMOTE', np.int64(5))",True,
+primary_oof,"('SVM-sigmoid + scaling + SMOTE', np.int64(1))",True,
+primary_oof,"('SVM-sigmoid + scaling + SMOTE', np.int64(2))",True,
+primary_oof,"('SVM-sigmoid + scaling + SMOTE', np.int64(3))",True,
+primary_oof,"('SVM-sigmoid + scaling + SMOTE', np.int64(4))",True,
+primary_oof,"('SVM-sigmoid + scaling + SMOTE', np.int64(5))",True,
+fold_summary_reconciliation,"cv_model_summary_training_only.csv: ('Baseline SVM-linear (no scaling, no SMOTE)',)",True,
+fold_summary_reconciliation,"cv_model_summary_training_only.csv: ('Baseline SVM-linear (no scaling, with SMOTE)',)",True,
+fold_summary_reconciliation,"cv_model_summary_training_only.csv: ('DecisionTree + scaling + SMOTE',)",True,
+fold_summary_reconciliation,"cv_model_summary_training_only.csv: ('GaussianNB + scaling + SMOTE',)",True,
+fold_summary_reconciliation,"cv_model_summary_training_only.csv: ('KNN + scaling + SMOTE',)",True,
+fold_summary_reconciliation,"cv_model_summary_training_only.csv: ('SVM-linear + scaling + SMOTE',)",True,
+fold_summary_reconciliation,"cv_model_summary_training_only.csv: ('SVM-poly + scaling + SMOTE',)",True,
+fold_summary_reconciliation,"cv_model_summary_training_only.csv: ('SVM-rbf + scaling + SMOTE',)",True,
+fold_summary_reconciliation,"cv_model_summary_training_only.csv: ('SVM-sigmoid + scaling + SMOTE',)",True,
+fold_summary_reconciliation,"feature_subset_model_comparison_training_only.csv: ('LinearSVC-L1', 'Baseline SVM-linear (no scaling, no SMOTE)')",True,
+fold_summary_reconciliation,"feature_subset_model_comparison_training_only.csv: ('LinearSVC-L1', 'Baseline SVM-linear (no scaling, with SMOTE)')",True,
+fold_summary_reconciliation,"feature_subset_model_comparison_training_only.csv: ('LinearSVC-L1', 'DecisionTree + scaling + SMOTE')",True,
+fold_summary_reconciliation,"feature_subset_model_comparison_training_only.csv: ('LinearSVC-L1', 'GaussianNB + scaling + SMOTE')",True,
+fold_summary_reconciliation,"feature_subset_model_comparison_training_only.csv: ('LinearSVC-L1', 'KNN + scaling + SMOTE')",True,
+fold_summary_reconciliation,"feature_subset_model_comparison_training_only.csv: ('LinearSVC-L1', 'SVM-linear + scaling + SMOTE')",True,
+fold_summary_reconciliation,"feature_subset_model_comparison_training_only.csv: ('LinearSVC-L1', 'SVM-poly + scaling + SMOTE')",True,
+fold_summary_reconciliation,"feature_subset_model_comparison_training_only.csv: ('LinearSVC-L1', 'SVM-rbf + scaling + SMOTE')",True,
+fold_summary_reconciliation,"feature_subset_model_comparison_training_only.csv: ('LinearSVC-L1', 'SVM-sigmoid + scaling + SMOTE')",True,
+fold_summary_reconciliation,"feature_subset_model_comparison_training_only.csv: ('LinearSVC-L2', 'Baseline SVM-linear (no scaling, no SMOTE)')",True,
+fold_summary_reconciliation,"feature_subset_model_comparison_training_only.csv: ('LinearSVC-L2', 'Baseline SVM-linear (no scaling, with SMOTE)')",True,
+fold_summary_reconciliation,"feature_subset_model_comparison_training_only.csv: ('LinearSVC-L2', 'DecisionTree + scaling + SMOTE')",True,
+fold_summary_reconciliation,"feature_subset_model_comparison_training_only.csv: ('LinearSVC-L2', 'GaussianNB + scaling + SMOTE')",True,
+fold_summary_reconciliation,"feature_subset_model_comparison_training_only.csv: ('LinearSVC-L2', 'KNN + scaling + SMOTE')",True,
+fold_summary_reconciliation,"feature_subset_model_comparison_training_only.csv: ('LinearSVC-L2', 'SVM-linear + scaling + SMOTE')",True,
+fold_summary_reconciliation,"feature_subset_model_comparison_training_only.csv: ('LinearSVC-L2', 'SVM-poly + scaling + SMOTE')",True,
+fold_summary_reconciliation,"feature_subset_model_comparison_training_only.csv: ('LinearSVC-L2', 'SVM-rbf + scaling + SMOTE')",True,
+fold_summary_reconciliation,"feature_subset_model_comparison_training_only.csv: ('LinearSVC-L2', 'SVM-sigmoid + scaling + SMOTE')",True,
+fold_summary_reconciliation,"feature_subset_model_comparison_training_only.csv: ('Mutual Information', 'Baseline SVM-linear (no scaling, no SMOTE)')",True,
+fold_summary_reconciliation,"feature_subset_model_comparison_training_only.csv: ('Mutual Information', 'Baseline SVM-linear (no scaling, with SMOTE)')",True,
+fold_summary_reconciliation,"feature_subset_model_comparison_training_only.csv: ('Mutual Information', 'DecisionTree + scaling + SMOTE')",True,
+fold_summary_reconciliation,"feature_subset_model_comparison_training_only.csv: ('Mutual Information', 'GaussianNB + scaling + SMOTE')",True,
+fold_summary_reconciliation,"feature_subset_model_comparison_training_only.csv: ('Mutual Information', 'KNN + scaling + SMOTE')",True,
+fold_summary_reconciliation,"feature_subset_model_comparison_training_only.csv: ('Mutual Information', 'SVM-linear + scaling + SMOTE')",True,
+fold_summary_reconciliation,"feature_subset_model_comparison_training_only.csv: ('Mutual Information', 'SVM-poly + scaling + SMOTE')",True,
+fold_summary_reconciliation,"feature_subset_model_comparison_training_only.csv: ('Mutual Information', 'SVM-rbf + scaling + SMOTE')",True,
+fold_summary_reconciliation,"feature_subset_model_comparison_training_only.csv: ('Mutual Information', 'SVM-sigmoid + scaling + SMOTE')",True,
+fold_summary_reconciliation,"feature_subset_model_comparison_training_only.csv: ('SHAP Rank 1 (DecisionTree + scaling + SMOTE)', 'Baseline SVM-linear (no scaling, no SMOTE)')",True,
+fold_summary_reconciliation,"feature_subset_model_comparison_training_only.csv: ('SHAP Rank 1 (DecisionTree + scaling + SMOTE)', 'Baseline SVM-linear (no scaling, with SMOTE)')",True,
+fold_summary_reconciliation,"feature_subset_model_comparison_training_only.csv: ('SHAP Rank 1 (DecisionTree + scaling + SMOTE)', 'DecisionTree + scaling + SMOTE')",True,
+fold_summary_reconciliation,"feature_subset_model_comparison_training_only.csv: ('SHAP Rank 1 (DecisionTree + scaling + SMOTE)', 'GaussianNB + scaling + SMOTE')",True,
+fold_summary_reconciliation,"feature_subset_model_comparison_training_only.csv: ('SHAP Rank 1 (DecisionTree + scaling + SMOTE)', 'KNN + scaling + SMOTE')",True,
+fold_summary_reconciliation,"feature_subset_model_comparison_training_only.csv: ('SHAP Rank 1 (DecisionTree + scaling + SMOTE)', 'SVM-linear + scaling + SMOTE')",True,
+fold_summary_reconciliation,"feature_subset_model_comparison_training_only.csv: ('SHAP Rank 1 (DecisionTree + scaling + SMOTE)', 'SVM-poly + scaling + SMOTE')",True,
+fold_summary_reconciliation,"feature_subset_model_comparison_training_only.csv: ('SHAP Rank 1 (DecisionTree + scaling + SMOTE)', 'SVM-rbf + scaling + SMOTE')",True,
+fold_summary_reconciliation,"feature_subset_model_comparison_training_only.csv: ('SHAP Rank 1 (DecisionTree + scaling + SMOTE)', 'SVM-sigmoid + scaling + SMOTE')",True,
+fold_summary_reconciliation,"feature_subset_model_comparison_training_only.csv: ('SHAP Rank 2 (Baseline SVM-linear (no scaling, with SMOTE))', 'Baseline SVM-linear (no scaling, no SMOTE)')",True,
+fold_summary_reconciliation,"feature_subset_model_comparison_training_only.csv: ('SHAP Rank 2 (Baseline SVM-linear (no scaling, with SMOTE))', 'Baseline SVM-linear (no scaling, with SMOTE)')",True,
+fold_summary_reconciliation,"feature_subset_model_comparison_training_only.csv: ('SHAP Rank 2 (Baseline SVM-linear (no scaling, with SMOTE))', 'DecisionTree + scaling + SMOTE')",True,
+fold_summary_reconciliation,"feature_subset_model_comparison_training_only.csv: ('SHAP Rank 2 (Baseline SVM-linear (no scaling, with SMOTE))', 'GaussianNB + scaling + SMOTE')",True,
+fold_summary_reconciliation,"feature_subset_model_comparison_training_only.csv: ('SHAP Rank 2 (Baseline SVM-linear (no scaling, with SMOTE))', 'KNN + scaling + SMOTE')",True,
+fold_summary_reconciliation,"feature_subset_model_comparison_training_only.csv: ('SHAP Rank 2 (Baseline SVM-linear (no scaling, with SMOTE))', 'SVM-linear + scaling + SMOTE')",True,
+fold_summary_reconciliation,"feature_subset_model_comparison_training_only.csv: ('SHAP Rank 2 (Baseline SVM-linear (no scaling, with SMOTE))', 'SVM-poly + scaling + SMOTE')",True,
+fold_summary_reconciliation,"feature_subset_model_comparison_training_only.csv: ('SHAP Rank 2 (Baseline SVM-linear (no scaling, with SMOTE))', 'SVM-rbf + scaling + SMOTE')",True,
+fold_summary_reconciliation,"feature_subset_model_comparison_training_only.csv: ('SHAP Rank 2 (Baseline SVM-linear (no scaling, with SMOTE))', 'SVM-sigmoid + scaling + SMOTE')",True,
+fold_summary_reconciliation,"feature_subset_model_comparison_training_only.csv: ('SHAP Rank 3 (Baseline SVM-linear (no scaling, no SMOTE))', 'Baseline SVM-linear (no scaling, no SMOTE)')",True,
+fold_summary_reconciliation,"feature_subset_model_comparison_training_only.csv: ('SHAP Rank 3 (Baseline SVM-linear (no scaling, no SMOTE))', 'Baseline SVM-linear (no scaling, with SMOTE)')",True,
+fold_summary_reconciliation,"feature_subset_model_comparison_training_only.csv: ('SHAP Rank 3 (Baseline SVM-linear (no scaling, no SMOTE))', 'DecisionTree + scaling + SMOTE')",True,
+fold_summary_reconciliation,"feature_subset_model_comparison_training_only.csv: ('SHAP Rank 3 (Baseline SVM-linear (no scaling, no SMOTE))', 'GaussianNB + scaling + SMOTE')",True,
+fold_summary_reconciliation,"feature_subset_model_comparison_training_only.csv: ('SHAP Rank 3 (Baseline SVM-linear (no scaling, no SMOTE))', 'KNN + scaling + SMOTE')",True,
+fold_summary_reconciliation,"feature_subset_model_comparison_training_only.csv: ('SHAP Rank 3 (Baseline SVM-linear (no scaling, no SMOTE))', 'SVM-linear + scaling + SMOTE')",True,
+fold_summary_reconciliation,"feature_subset_model_comparison_training_only.csv: ('SHAP Rank 3 (Baseline SVM-linear (no scaling, no SMOTE))', 'SVM-poly + scaling + SMOTE')",True,
+fold_summary_reconciliation,"feature_subset_model_comparison_training_only.csv: ('SHAP Rank 3 (Baseline SVM-linear (no scaling, no SMOTE))', 'SVM-rbf + scaling + SMOTE')",True,
+fold_summary_reconciliation,"feature_subset_model_comparison_training_only.csv: ('SHAP Rank 3 (Baseline SVM-linear (no scaling, no SMOTE))', 'SVM-sigmoid + scaling + SMOTE')",True,
+holdout_confusion_reconciliation,DecisionTree + scaling + SMOTE,True,
+holdout_confusion_reconciliation,"Baseline SVM-linear (no scaling, no SMOTE)",True,
+holdout_confusion_reconciliation,SVM-rbf + scaling + SMOTE,True,
+holdout_confusion_reconciliation,KNN + scaling + SMOTE,True,
+holdout_confusion_reconciliation,"Baseline SVM-linear (no scaling, with SMOTE)",True,
+holdout_confusion_reconciliation,SVM-poly + scaling + SMOTE,True,
+holdout_confusion_reconciliation,SVM-linear + scaling + SMOTE,True,
+holdout_confusion_reconciliation,GaussianNB + scaling + SMOTE,True,
+holdout_confusion_reconciliation,SVM-sigmoid + scaling + SMOTE,True,
+classwise_support,accuracy is not a class with fractional support,True,
+split_sensitivity_reconciliation,DecisionTree + scaling + SMOTE,True,
+split_sensitivity_reconciliation,KNN + scaling + SMOTE,True,
+split_sensitivity_reconciliation,SVM-rbf + scaling + SMOTE,True,
+smote,"five training folds balanced, correct synthetic counts",True,
+smote,reported marginal range audit,True,
+tree_structure,18 leaves and resampled training support,True,
+clean_rerun_reproduction,baseline_svm_linear_no_scaling_with_without_smote.csv,True,Shared scientific numeric columns compared; execution times excluded; invalid legacy accuracy-class row intentionally removed.
+clean_rerun_reproduction,baseline_svm_linear_no_scaling_with_without_smote_fold_results.csv,True,Shared scientific numeric columns compared; execution times excluded; invalid legacy accuracy-class row intentionally removed.
+clean_rerun_reproduction,class_prior_sensitivity.csv,True,Shared scientific numeric columns compared; execution times excluded; invalid legacy accuracy-class row intentionally removed.
+clean_rerun_reproduction,cleaned_dataset_used_for_modeling.csv,True,Shared scientific numeric columns compared; execution times excluded; invalid legacy accuracy-class row intentionally removed.
+clean_rerun_reproduction,composition_mi_rank_sensitivity.csv,True,Shared scientific numeric columns compared; execution times excluded; invalid legacy accuracy-class row intentionally removed.
+clean_rerun_reproduction,cv_model_fold_results_training_only.csv,True,Shared scientific numeric columns compared; execution times excluded; invalid legacy accuracy-class row intentionally removed.
+clean_rerun_reproduction,cv_model_summary_training_only.csv,True,Shared scientific numeric columns compared; execution times excluded; invalid legacy accuracy-class row intentionally removed.
+clean_rerun_reproduction,decision_tree_depth_limited_max_depth_10_full_training_structure_summary.csv,True,Shared scientific numeric columns compared; execution times excluded; invalid legacy accuracy-class row intentionally removed.
+clean_rerun_reproduction,decision_tree_depth_limited_max_depth_10_full_training_terminal_nodes.csv,True,Shared scientific numeric columns compared; execution times excluded; invalid legacy accuracy-class row intentionally removed.
+clean_rerun_reproduction,decision_tree_depth_limited_max_depth_10_holdout_classwise_metrics.csv,True,Shared scientific numeric columns compared; execution times excluded; invalid legacy accuracy-class row intentionally removed.
+clean_rerun_reproduction,decision_tree_depth_limited_max_depth_10_holdout_confusion_matrix.csv,True,Shared scientific numeric columns compared; execution times excluded; invalid legacy accuracy-class row intentionally removed.
+clean_rerun_reproduction,decision_tree_learning_curve.csv,True,Shared scientific numeric columns compared; execution times excluded; invalid legacy accuracy-class row intentionally removed.
+clean_rerun_reproduction,decision_tree_max_depth_sensitivity.csv,True,Shared scientific numeric columns compared; execution times excluded; invalid legacy accuracy-class row intentionally removed.
+clean_rerun_reproduction,decision_tree_pruning_cv_fold_results.csv,True,Shared scientific numeric columns compared; execution times excluded; invalid legacy accuracy-class row intentionally removed.
+clean_rerun_reproduction,decision_tree_pruning_sensitivity.csv,True,Shared scientific numeric columns compared; execution times excluded; invalid legacy accuracy-class row intentionally removed.
+clean_rerun_reproduction,decision_tree_unrestricted_max_depth_None_full_training_structure_summary.csv,True,Shared scientific numeric columns compared; execution times excluded; invalid legacy accuracy-class row intentionally removed.
+clean_rerun_reproduction,decision_tree_unrestricted_max_depth_None_full_training_terminal_nodes.csv,True,Shared scientific numeric columns compared; execution times excluded; invalid legacy accuracy-class row intentionally removed.
+clean_rerun_reproduction,decision_tree_unrestricted_max_depth_None_holdout_classwise_metrics.csv,True,Shared scientific numeric columns compared; execution times excluded; invalid legacy accuracy-class row intentionally removed.
+clean_rerun_reproduction,decision_tree_unrestricted_max_depth_None_holdout_confusion_matrix.csv,True,Shared scientific numeric columns compared; execution times excluded; invalid legacy accuracy-class row intentionally removed.
+clean_rerun_reproduction,feature_importance_linearsvc_l1.csv,True,Shared scientific numeric columns compared; execution times excluded; invalid legacy accuracy-class row intentionally removed.
+clean_rerun_reproduction,feature_importance_linearsvc_l2.csv,True,Shared scientific numeric columns compared; execution times excluded; invalid legacy accuracy-class row intentionally removed.
+clean_rerun_reproduction,feature_importance_mutual_information.csv,True,Shared scientific numeric columns compared; execution times excluded; invalid legacy accuracy-class row intentionally removed.
+clean_rerun_reproduction,feature_importance_shap_rank_1_decisiontree_plus_scaling_plus_smote.csv,True,Shared scientific numeric columns compared; execution times excluded; invalid legacy accuracy-class row intentionally removed.
+clean_rerun_reproduction,feature_importance_shap_rank_2_baseline_svm_linear_no_scaling_with_smote.csv,True,Shared scientific numeric columns compared; execution times excluded; invalid legacy accuracy-class row intentionally removed.
+clean_rerun_reproduction,feature_importance_shap_rank_3_baseline_svm_linear_no_scaling_no_smote.csv,True,Shared scientific numeric columns compared; execution times excluded; invalid legacy accuracy-class row intentionally removed.
+clean_rerun_reproduction,feature_rank_matrix.csv,True,Shared scientific numeric columns compared; execution times excluded; invalid legacy accuracy-class row intentionally removed.
+clean_rerun_reproduction,feature_rank_spearman.csv,True,Shared scientific numeric columns compared; execution times excluded; invalid legacy accuracy-class row intentionally removed.
+clean_rerun_reproduction,feature_subset_model_comparison_holdout.csv,True,Shared scientific numeric columns compared; execution times excluded; invalid legacy accuracy-class row intentionally removed.
+clean_rerun_reproduction,feature_subset_model_comparison_training_only.csv,True,Shared scientific numeric columns compared; execution times excluded; invalid legacy accuracy-class row intentionally removed.
+clean_rerun_reproduction,feature_subset_model_fold_results_training_only.csv,True,Shared scientific numeric columns compared; execution times excluded; invalid legacy accuracy-class row intentionally removed.
+clean_rerun_reproduction,holdout_all_model_summary.csv,True,Shared scientific numeric columns compared; execution times excluded; invalid legacy accuracy-class row intentionally removed.
+clean_rerun_reproduction,holdout_bootstrap_ci_stratified.csv,True,Shared scientific numeric columns compared; execution times excluded; invalid legacy accuracy-class row intentionally removed.
+clean_rerun_reproduction,holdout_classwise_exact_intervals.csv,True,Shared scientific numeric columns compared; execution times excluded; invalid legacy accuracy-class row intentionally removed.
+clean_rerun_reproduction,holdout_classwise_metrics.csv,True,Shared scientific numeric columns compared; execution times excluded; invalid legacy accuracy-class row intentionally removed.
+clean_rerun_reproduction,holdout_confusion_matrix.csv,True,Shared scientific numeric columns compared; execution times excluded; invalid legacy accuracy-class row intentionally removed.
+clean_rerun_reproduction,holdout_confusion_matrix_baseline_svm_linear_no_scaling_no_smote.csv,True,Shared scientific numeric columns compared; execution times excluded; invalid legacy accuracy-class row intentionally removed.
+clean_rerun_reproduction,holdout_confusion_matrix_baseline_svm_linear_no_scaling_with_smote.csv,True,Shared scientific numeric columns compared; execution times excluded; invalid legacy accuracy-class row intentionally removed.
+clean_rerun_reproduction,holdout_confusion_matrix_decisiontree_plus_scaling_plus_smote.csv,True,Shared scientific numeric columns compared; execution times excluded; invalid legacy accuracy-class row intentionally removed.
+clean_rerun_reproduction,holdout_confusion_matrix_gaussiannb_plus_scaling_plus_smote.csv,True,Shared scientific numeric columns compared; execution times excluded; invalid legacy accuracy-class row intentionally removed.
+clean_rerun_reproduction,holdout_confusion_matrix_knn_plus_scaling_plus_smote.csv,True,Shared scientific numeric columns compared; execution times excluded; invalid legacy accuracy-class row intentionally removed.
+clean_rerun_reproduction,holdout_confusion_matrix_svm_linear_plus_scaling_plus_smote.csv,True,Shared scientific numeric columns compared; execution times excluded; invalid legacy accuracy-class row intentionally removed.
+clean_rerun_reproduction,holdout_confusion_matrix_svm_poly_plus_scaling_plus_smote.csv,True,Shared scientific numeric columns compared; execution times excluded; invalid legacy accuracy-class row intentionally removed.
+clean_rerun_reproduction,holdout_confusion_matrix_svm_rbf_plus_scaling_plus_smote.csv,True,Shared scientific numeric columns compared; execution times excluded; invalid legacy accuracy-class row intentionally removed.
+clean_rerun_reproduction,holdout_confusion_matrix_svm_sigmoid_plus_scaling_plus_smote.csv,True,Shared scientific numeric columns compared; execution times excluded; invalid legacy accuracy-class row intentionally removed.
+clean_rerun_reproduction,holdout_selected_model_classwise_report.csv,True,Shared scientific numeric columns compared; execution times excluded; invalid legacy accuracy-class row intentionally removed.
+clean_rerun_reproduction,holdout_selected_model_confusion_matrix_counts.csv,True,Shared scientific numeric columns compared; execution times excluded; invalid legacy accuracy-class row intentionally removed.
+clean_rerun_reproduction,holdout_selected_model_summary.csv,True,Shared scientific numeric columns compared; execution times excluded; invalid legacy accuracy-class row intentionally removed.
+clean_rerun_reproduction,original_model_selection_metric_sensitivity.csv,True,Shared scientific numeric columns compared; execution times excluded; invalid legacy accuracy-class row intentionally removed.
+clean_rerun_reproduction,predictor_observed_ranges.csv,True,Shared scientific numeric columns compared; execution times excluded; invalid legacy accuracy-class row intentionally removed.
+clean_rerun_reproduction,predictor_spearman_correlations.csv,True,Shared scientific numeric columns compared; execution times excluded; invalid legacy accuracy-class row intentionally removed.
+clean_rerun_reproduction,proxy_group_membership.csv,True,Shared scientific numeric columns compared; execution times excluded; invalid legacy accuracy-class row intentionally removed.
+clean_rerun_reproduction,reviewer_comment_coverage.csv,True,Shared scientific numeric columns compared; execution times excluded; invalid legacy accuracy-class row intentionally removed.
+clean_rerun_reproduction,reviewer_group_cv_assignments.csv,True,Shared scientific numeric columns compared; execution times excluded; invalid legacy accuracy-class row intentionally removed.
+clean_rerun_reproduction,reviewer_group_cv_fold_results.csv,True,Shared scientific numeric columns compared; execution times excluded; invalid legacy accuracy-class row intentionally removed.
+clean_rerun_reproduction,reviewer_group_cv_predictions.csv,True,Shared scientific numeric columns compared; execution times excluded; invalid legacy accuracy-class row intentionally removed.
+clean_rerun_reproduction,reviewer_group_model_rank_variability.csv,True,Shared scientific numeric columns compared; execution times excluded; invalid legacy accuracy-class row intentionally removed.
+clean_rerun_reproduction,reviewer_table7_training_cv.csv,True,Shared scientific numeric columns compared; execution times excluded; invalid legacy accuracy-class row intentionally removed.
+clean_rerun_reproduction,reviewer_table8_proxy_group_cv.csv,True,Shared scientific numeric columns compared; execution times excluded; invalid legacy accuracy-class row intentionally removed.
+clean_rerun_reproduction,reviewer_training_cv_assignments.csv,True,Shared scientific numeric columns compared; execution times excluded; invalid legacy accuracy-class row intentionally removed.
+clean_rerun_reproduction,reviewer_training_cv_fold_results.csv,True,Shared scientific numeric columns compared; execution times excluded; invalid legacy accuracy-class row intentionally removed.
+clean_rerun_reproduction,reviewer_training_cv_predictions.csv,True,Shared scientific numeric columns compared; execution times excluded; invalid legacy accuracy-class row intentionally removed.
+clean_rerun_reproduction,revision_claim_comparison.csv,True,Shared scientific numeric columns compared; execution times excluded; invalid legacy accuracy-class row intentionally removed.
+clean_rerun_reproduction,selected_decision_tree_structure_summary.csv,True,Shared scientific numeric columns compared; execution times excluded; invalid legacy accuracy-class row intentionally removed.
+clean_rerun_reproduction,selected_decision_tree_terminal_nodes.csv,True,Shared scientific numeric columns compared; execution times excluded; invalid legacy accuracy-class row intentionally removed.
+clean_rerun_reproduction,shap_dependence_hlb_oof_values.csv,True,Shared scientific numeric columns compared; execution times excluded; invalid legacy accuracy-class row intentionally removed.
+clean_rerun_reproduction,shap_hlb_level_summary.csv,True,Shared scientific numeric columns compared; execution times excluded; invalid legacy accuracy-class row intentionally removed.
+clean_rerun_reproduction,smote_feature_range_summary.csv,True,Shared scientific numeric columns compared; execution times excluded; invalid legacy accuracy-class row intentionally removed.
+clean_rerun_reproduction,smote_feature_ranges_5folds.csv,True,Shared scientific numeric columns compared; execution times excluded; invalid legacy accuracy-class row intentionally removed.
+clean_rerun_reproduction,smote_feature_ranges_full_training.csv,True,Shared scientific numeric columns compared; execution times excluded; invalid legacy accuracy-class row intentionally removed.
+clean_rerun_reproduction,smote_fold_distribution_summary.csv,True,Shared scientific numeric columns compared; execution times excluded; invalid legacy accuracy-class row intentionally removed.
+clean_rerun_reproduction,smote_fold_distributions.csv,True,Shared scientific numeric columns compared; execution times excluded; invalid legacy accuracy-class row intentionally removed.
+clean_rerun_reproduction,smote_sensitivity_with_without.csv,True,Shared scientific numeric columns compared; execution times excluded; invalid legacy accuracy-class row intentionally removed.
+clean_rerun_reproduction,smote_sensitivity_with_without_fold_results.csv,True,Shared scientific numeric columns compared; execution times excluded; invalid legacy accuracy-class row intentionally removed.
+clean_rerun_reproduction,source_workbook_figure_comparison.csv,True,Shared scientific numeric columns compared; execution times excluded; invalid legacy accuracy-class row intentionally removed.
+clean_rerun_reproduction,train_test_split_sensitivity_50seeds_raw.csv,True,Shared scientific numeric columns compared; execution times excluded; invalid legacy accuracy-class row intentionally removed.
+clean_rerun_reproduction,train_test_split_sensitivity_50seeds_summary.csv,True,Shared scientific numeric columns compared; execution times excluded; invalid legacy accuracy-class row intentionally removed.
+clean_rerun_reproduction,training_partial_mass_normalized.csv,True,Shared scientific numeric columns compared; execution times excluded; invalid legacy accuracy-class row intentionally removed.
+word_table,JADS_1703_Revised_Manuscript_Clean.docx: Table 1,True,Every header and cell compared; 8 data rows
+word_table,JADS_1703_Revised_Manuscript_Clean.docx: Table 2,True,Every header and cell compared; 9 data rows
+word_table,JADS_1703_Revised_Manuscript_Clean.docx: Table 3,True,Every header and cell compared; 9 data rows
+word_table,JADS_1703_Revised_Manuscript_Clean.docx: Table 4,True,Every header and cell compared; 7 data rows
+word_table,JADS_1703_Revised_Manuscript_Clean.docx: Table 5,True,Every header and cell compared; 6 data rows
+word_table,JADS_1703_Revised_Manuscript_Clean.docx: Table 6,True,Every header and cell compared; 7 data rows
+word_table,JADS_1703_Revised_Manuscript_Clean.docx: Table 7,True,Every header and cell compared; 12 data rows
+word_table,JADS_1703_Revised_Manuscript_Clean.docx: Table 8,True,Every header and cell compared; 8 data rows
+word_figure,JADS_1703_Revised_Manuscript_Clean.docx: Figure 1,True,
+word_figure,JADS_1703_Revised_Manuscript_Clean.docx: Figure 2,True,
+word_figure,JADS_1703_Revised_Manuscript_Clean.docx: Figure 3,True,
+word_figure,JADS_1703_Revised_Manuscript_Clean.docx: Figure 4,True,
+word_figure,JADS_1703_Revised_Manuscript_Clean.docx: Figure 5,True,
+abstract,JADS_1703_Revised_Manuscript_Clean.docx,True,272 whitespace-delimited words
+software_consistency,JADS_1703_Revised_Manuscript_Clean.docx,True,
+section_numbering,JADS_1703_Revised_Manuscript_Clean.docx,True,Method subsections explicitly numbered 3.1-3.7 to match response locators
+chemical_limits,JADS_1703_Revised_Manuscript_Clean.docx: not mapped to classical Winsor,True,
+chemical_limits,JADS_1703_Revised_Manuscript_Clean.docx: observer agreement,True,
+chemical_limits,JADS_1703_Revised_Manuscript_Clean.docx: co-surfactant mass is unavailable,True,
+chemical_limits,JADS_1703_Revised_Manuscript_Clean.docx: measurement timing is unknown,True,
+chemical_limits,JADS_1703_Revised_Manuscript_Clean.docx: not confirmation of batch independence,True,
+chemical_limits,JADS_1703_Revised_Manuscript_Clean.docx: No extrapolation,True,
+word_table,JADS_1703_Revised_Manuscript_Highlighted.docx: Table 1,True,Every header and cell compared; 8 data rows
+word_table,JADS_1703_Revised_Manuscript_Highlighted.docx: Table 2,True,Every header and cell compared; 9 data rows
+word_table,JADS_1703_Revised_Manuscript_Highlighted.docx: Table 3,True,Every header and cell compared; 9 data rows
+word_table,JADS_1703_Revised_Manuscript_Highlighted.docx: Table 4,True,Every header and cell compared; 7 data rows
+word_table,JADS_1703_Revised_Manuscript_Highlighted.docx: Table 5,True,Every header and cell compared; 6 data rows
+word_table,JADS_1703_Revised_Manuscript_Highlighted.docx: Table 6,True,Every header and cell compared; 7 data rows
+word_table,JADS_1703_Revised_Manuscript_Highlighted.docx: Table 7,True,Every header and cell compared; 12 data rows
+word_table,JADS_1703_Revised_Manuscript_Highlighted.docx: Table 8,True,Every header and cell compared; 8 data rows
+word_figure,JADS_1703_Revised_Manuscript_Highlighted.docx: Figure 1,True,
+word_figure,JADS_1703_Revised_Manuscript_Highlighted.docx: Figure 2,True,
+word_figure,JADS_1703_Revised_Manuscript_Highlighted.docx: Figure 3,True,
+word_figure,JADS_1703_Revised_Manuscript_Highlighted.docx: Figure 4,True,
+word_figure,JADS_1703_Revised_Manuscript_Highlighted.docx: Figure 5,True,
+abstract,JADS_1703_Revised_Manuscript_Highlighted.docx,True,272 whitespace-delimited words
+software_consistency,JADS_1703_Revised_Manuscript_Highlighted.docx,True,
+section_numbering,JADS_1703_Revised_Manuscript_Highlighted.docx,True,Method subsections explicitly numbered 3.1-3.7 to match response locators
+chemical_limits,JADS_1703_Revised_Manuscript_Highlighted.docx: not mapped to classical Winsor,True,
+chemical_limits,JADS_1703_Revised_Manuscript_Highlighted.docx: observer agreement,True,
+chemical_limits,JADS_1703_Revised_Manuscript_Highlighted.docx: co-surfactant mass is unavailable,True,
+chemical_limits,JADS_1703_Revised_Manuscript_Highlighted.docx: measurement timing is unknown,True,
+chemical_limits,JADS_1703_Revised_Manuscript_Highlighted.docx: not confirmation of batch independence,True,
+chemical_limits,JADS_1703_Revised_Manuscript_Highlighted.docx: No extrapolation,True,
+response_coverage,editor plus all 22 reviewer points,True,
+response_numbers,"Reviewer#1, Concern#2",True,
+response_numbers,"Reviewer#1, Concern#3",True,
+response_numbers,"Reviewer#1, Concern#4",True,
+response_numbers,"Reviewer#1, Concern#5",True,
+response_numbers,"Reviewer#2, Concern#3",True,
+response_numbers,"Reviewer#2, Concern#5",True,
+response_numbers,"Reviewer#2, Concern#6",True,
+response_numbers,"Reviewer#2, Concern#7",True,
+response_numbers,"Reviewer#3, Concern#1",True,
+response_numbers,"Reviewer#3, Concern#3",True,
+response_numbers,"Reviewer#3, Concern#5",True,
+response_numbers,"Reviewer#3, Concern#6",True,
+response_information_limits,"Reviewer#1, Concern#1",True,
+response_information_limits,"Reviewer#2, Concern#2",True,
+response_information_limits,"Reviewer#3, Concern#2",True,
+response_information_limits,"Reviewer#3, Concern#3",True,
+response_information_limits,"Reviewer#3, Concern#5",True,
+response_information_limits,"Reviewer#3, Concern#7",True,
+reviewer_pdf,all three reviewer sections and editorial guidance available,True,
+rendered_pdf,JADS_1703_Response_to_Reviewers.pdf,True,6 pages; text present; visual layout reviewed separately
+rendered_pdf,JADS_1703_Revised_Manuscript_Clean.pdf,True,20 pages; text present; visual layout reviewed separately
+rendered_pdf,JADS_1703_Revised_Manuscript_Highlighted.pdf,True,20 pages; text present; visual layout reviewed separately

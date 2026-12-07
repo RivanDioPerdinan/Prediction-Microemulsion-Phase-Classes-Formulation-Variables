@@ -1,0 +1,104 @@
+Requirement already satisfied: numpy==2.0.2 in d:\perkuliahan\tugas akhir kuliah\revisi reviewer prediksi kelas fasa\06122026 - jads\microemulsion-ml\.venv\lib\site-packages (from -r requirements.txt (line 1)) (2.0.2)
+Requirement already satisfied: pandas==2.2.2 in d:\perkuliahan\tugas akhir kuliah\revisi reviewer prediksi kelas fasa\06122026 - jads\microemulsion-ml\.venv\lib\site-packages (from -r requirements.txt (line 2)) (2.2.2)
+Requirement already satisfied: scikit-learn==1.4.2 in d:\perkuliahan\tugas akhir kuliah\revisi reviewer prediksi kelas fasa\06122026 - jads\microemulsion-ml\.venv\lib\site-packages (from -r requirements.txt (line 3)) (1.4.2)
+Requirement already satisfied: imbalanced-learn==0.13.0 in d:\perkuliahan\tugas akhir kuliah\revisi reviewer prediksi kelas fasa\06122026 - jads\microemulsion-ml\.venv\lib\site-packages (from -r requirements.txt (line 4)) (0.13.0)
+Requirement already satisfied: matplotlib==3.8.4 in d:\perkuliahan\tugas akhir kuliah\revisi reviewer prediksi kelas fasa\06122026 - jads\microemulsion-ml\.venv\lib\site-packages (from -r requirements.txt (line 5)) (3.8.4)
+Requirement already satisfied: shap==0.50.0 in d:\perkuliahan\tugas akhir kuliah\revisi reviewer prediksi kelas fasa\06122026 - jads\microemulsion-ml\.venv\lib\site-packages (from -r requirements.txt (line 6)) (0.50.0)
+Requirement already satisfied: scipy==1.13.0 in d:\perkuliahan\tugas akhir kuliah\revisi reviewer prediksi kelas fasa\06122026 - jads\microemulsion-ml\.venv\lib\site-packages (from -r requirements.txt (line 7)) (1.13.0)
+Requirement already satisfied: numba==0.60.0 in d:\perkuliahan\tugas akhir kuliah\revisi reviewer prediksi kelas fasa\06122026 - jads\microemulsion-ml\.venv\lib\site-packages (from -r requirements.txt (line 8)) (0.60.0)
+Requirement already satisfied: llvmlite==0.43.0 in d:\perkuliahan\tugas akhir kuliah\revisi reviewer prediksi kelas fasa\06122026 - jads\microemulsion-ml\.venv\lib\site-packages (from -r requirements.txt (line 9)) (0.43.0)
+Requirement already satisfied: joblib==1.4.2 in d:\perkuliahan\tugas akhir kuliah\revisi reviewer prediksi kelas fasa\06122026 - jads\microemulsion-ml\.venv\lib\site-packages (from -r requirements.txt (line 10)) (1.4.2)
+Requirement already satisfied: threadpoolctl==3.5.0 in d:\perkuliahan\tugas akhir kuliah\revisi reviewer prediksi kelas fasa\06122026 - jads\microemulsion-ml\.venv\lib\site-packages (from -r requirements.txt (line 11)) (3.5.0)
+Collecting sklearn-compat==0.1.3 (from -r requirements.txt (line 12))
+  Using cached sklearn_compat-0.1.3-py3-none-any.whl.metadata (18 kB)
+Requirement already satisfied: slicer==0.0.8 in d:\perkuliahan\tugas akhir kuliah\revisi reviewer prediksi kelas fasa\06122026 - jads\microemulsion-ml\.venv\lib\site-packages (from -r requirements.txt (line 13)) (0.0.8)
+Collecting tqdm==4.66.4 (from -r requirements.txt (line 14))
+  Using cached tqdm-4.66.4-py3-none-any.whl.metadata (57 kB)
+Collecting packaging==24.0 (from -r requirements.txt (line 15))
+  Using cached packaging-24.0-py3-none-any.whl.metadata (3.2 kB)
+Collecting cloudpickle==3.0.0 (from -r requirements.txt (line 16))
+  Using cached cloudpickle-3.0.0-py3-none-any.whl.metadata (7.0 kB)
+Requirement already satisfied: typing_extensions==4.16.0 in d:\perkuliahan\tugas akhir kuliah\revisi reviewer prediksi kelas fasa\06122026 - jads\microemulsion-ml\.venv\lib\site-packages (from -r requirements.txt (line 17)) (4.16.0)
+Collecting contourpy==1.2.1 (from -r requirements.txt (line 18))
+  Using cached contourpy-1.2.1-cp312-cp312-win_amd64.whl.metadata (5.8 kB)
+Requirement already satisfied: cycler==0.12.1 in d:\perkuliahan\tugas akhir kuliah\revisi reviewer prediksi kelas fasa\06122026 - jads\microemulsion-ml\.venv\lib\site-packages (from -r requirements.txt (line 19)) (0.12.1)
+Collecting fonttools==4.51.0 (from -r requirements.txt (line 20))
+  Using cached fonttools-4.51.0-cp312-cp312-win_amd64.whl.metadata (162 kB)
+Collecting kiwisolver==1.4.5 (from -r requirements.txt (line 21))
+  Using cached kiwisolver-1.4.5-cp312-cp312-win_amd64.whl.metadata (6.5 kB)
+Collecting pillow==10.3.0 (from -r requirements.txt (line 22))
+  Using cached pillow-10.3.0-cp312-cp312-win_amd64.whl.metadata (9.4 kB)
+Collecting pyparsing==3.1.2 (from -r requirements.txt (line 23))
+  Using cached pyparsing-3.1.2-py3-none-any.whl.metadata (5.1 kB)
+Collecting python-dateutil==2.9.0.post0 (from -r requirements.txt (line 24))
+  Using cached python_dateutil-2.9.0.post0-py2.py3-none-any.whl.metadata (8.4 kB)
+Collecting pytz==2024.1 (from -r requirements.txt (line 25))
+  Using cached pytz-2024.1-py2.py3-none-any.whl.metadata (22 kB)
+Collecting tzdata==2024.1 (from -r requirements.txt (line 26))
+  Using cached tzdata-2024.1-py2.py3-none-any.whl.metadata (1.4 kB)
+Collecting six==1.16.0 (from -r requirements.txt (line 27))
+  Using cached six-1.16.0-py2.py3-none-any.whl.metadata (1.8 kB)
+Requirement already satisfied: colorama==0.4.6 in d:\perkuliahan\tugas akhir kuliah\revisi reviewer prediksi kelas fasa\06122026 - jads\microemulsion-ml\.venv\lib\site-packages (from -r requirements.txt (line 28)) (0.4.6)
+Using cached sklearn_compat-0.1.3-py3-none-any.whl (18 kB)
+Using cached tqdm-4.66.4-py3-none-any.whl (78 kB)
+Using cached packaging-24.0-py3-none-any.whl (53 kB)
+Using cached cloudpickle-3.0.0-py3-none-any.whl (20 kB)
+Using cached contourpy-1.2.1-cp312-cp312-win_amd64.whl (189 kB)
+Using cached fonttools-4.51.0-cp312-cp312-win_amd64.whl (2.2 MB)
+Using cached kiwisolver-1.4.5-cp312-cp312-win_amd64.whl (56 kB)
+Using cached pillow-10.3.0-cp312-cp312-win_amd64.whl (2.5 MB)
+Using cached pyparsing-3.1.2-py3-none-any.whl (103 kB)
+Using cached python_dateutil-2.9.0.post0-py2.py3-none-any.whl (229 kB)
+Using cached pytz-2024.1-py2.py3-none-any.whl (505 kB)
+Using cached tzdata-2024.1-py2.py3-none-any.whl (345 kB)
+Using cached six-1.16.0-py2.py3-none-any.whl (11 kB)
+Installing collected packages: pytz, tzdata, tqdm, six, pyparsing, pillow, packaging, kiwisolver, fonttools, contourpy, cloudpickle, python-dateutil, sklearn-compat
+  Attempting uninstall: pytz
+    Found existing installation: pytz 2026.6
+    Uninstalling pytz-2026.6:
+      Successfully uninstalled pytz-2026.6
+  Attempting uninstall: tzdata
+    Found existing installation: tzdata 2026.6
+    Uninstalling tzdata-2026.6:
+      Successfully uninstalled tzdata-2026.6
+  Attempting uninstall: tqdm
+    Found existing installation: tqdm 4.70.1
+    Uninstalling tqdm-4.70.1:
+      Successfully uninstalled tqdm-4.70.1
+  Attempting uninstall: pyparsing
+    Found existing installation: pyparsing 3.3.3
+    Uninstalling pyparsing-3.3.3:
+      Successfully uninstalled pyparsing-3.3.3
+  Attempting uninstall: pillow
+    Found existing installation: pillow 13.0.0
+    Uninstalling pillow-13.0.0:
+      Successfully uninstalled pillow-13.0.0
+  Attempting uninstall: packaging
+    Found existing installation: packaging 26.4
+    Uninstalling packaging-26.4:
+      Successfully uninstalled packaging-26.4
+  Attempting uninstall: kiwisolver
+    Found existing installation: kiwisolver 1.5.1
+    Uninstalling kiwisolver-1.5.1:
+      Successfully uninstalled kiwisolver-1.5.1
+  Attempting uninstall: fonttools
+    Found existing installation: fonttools 4.69.1
+    Uninstalling fonttools-4.69.1:
+      Successfully uninstalled fonttools-4.69.1
+  Attempting uninstall: contourpy
+    Found existing installation: contourpy 1.4.0
+    Uninstalling contourpy-1.4.0:
+      Successfully uninstalled contourpy-1.4.0
+  Attempting uninstall: cloudpickle
+    Found existing installation: cloudpickle 3.1.3
+    Uninstalling cloudpickle-3.1.3:
+      Successfully uninstalled cloudpickle-3.1.3
+  Attempting uninstall: python-dateutil
+    Found existing installation: python-dateutil 4.0.0
+    Uninstalling python-dateutil-4.0.0:
+      Successfully uninstalled python-dateutil-4.0.0
+  Attempting uninstall: sklearn-compat
+    Found existing installation: sklearn-compat 0.1.6
+    Uninstalling sklearn-compat-0.1.6:
+      Successfully uninstalled sklearn-compat-0.1.6
+Successfully installed cloudpickle-3.0.0 contourpy-1.2.1 fonttools-4.51.0 kiwisolver-1.4.5 packaging-24.0 pillow-10.3.0 pyparsing-3.1.2 python-dateutil-2.9.0.post0 pytz-2024.1 six-1.16.0 sklearn-compat-0.1.3 tqdm-4.66.4 tzdata-2024.1

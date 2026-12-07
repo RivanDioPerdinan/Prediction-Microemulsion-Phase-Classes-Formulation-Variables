@@ -1,0 +1,51 @@
+Pinned manuscript environment verified: Python 3.12.3.
+Starting full workflow: original analysis and reviewer revision analyses.
+Original nine-model training CV finished.
+SHAP ranking 1/3: DecisionTree + scaling + SMOTE
+SHAP ranking 2/3: Baseline SVM-linear (no scaling, with SMOTE)
+SHAP ranking 3/3: Baseline SVM-linear (no scaling, no SMOTE)
+Starting supplementary reviewer analyses on the original training partition.
+Reviewer analyses: fixed training folds finished.
+Manuscript numeric audit: 171/171 match; 0 require reconciliation.
+Supplied workbook Fig 2/Fig 4: 60/60 values agree.
+Synchronized three Word submission copies; abstract 272 whitespace-delimited words. Original documents unchanged.
+{
+  "status": "passed",
+  "checks": 323,
+  "passed": 323,
+  "failed": 0,
+  "failure_details": [],
+  "tables_read": 87,
+  "figures_decoded": 33,
+  "submission_documents": 3,
+  "reviewer_concerns": 23,
+  "visual_inspection": "See visual_review.json and rendered submission PDFs; numerical parsing alone is not layout verification.",
+  "scientific_scope": "Recorded visual categories; chemistry gaps are answered by explicit limitations, not invented experiments."
+}
+Finished successfully.
+Dataset: D:\Perkuliahan\Tugas Akhir Kuliah\Revisi Reviewer Prediksi Kelas Fasa\06122026 - JADS\microemulsion-ml\data\raw_dataset.csv
+Output directory: D:\Perkuliahan\Tugas Akhir Kuliah\Revisi Reviewer Prediksi Kelas Fasa\06122026 - JADS\microemulsion-ml\outputs
+Selected model: DecisionTree + scaling + SMOTE
+Figure DPI: 600
+SHAP available: True
+Numeric claims matching manuscript: 171/171
+Numeric claims requiring reconciliation: 0
+Saved predictions, partitions, manuscript claims, and artifact hashes verified.
+D:\Perkuliahan\Tugas Akhir Kuliah\Revisi Reviewer Prediksi Kelas Fasa\06122026 - JADS\microemulsion-ml\outputs\submission\JADS_1703_Revised_Manuscript_Clean.pdf
+D:\Perkuliahan\Tugas Akhir Kuliah\Revisi Reviewer Prediksi Kelas Fasa\06122026 - JADS\microemulsion-ml\outputs\submission\JADS_1703_Revised_Manuscript_Highlighted.pdf
+D:\Perkuliahan\Tugas Akhir Kuliah\Revisi Reviewer Prediksi Kelas Fasa\06122026 - JADS\microemulsion-ml\outputs\submission\JADS_1703_Response_to_Reviewers.pdf
+{
+  "status": "passed",
+  "checks": 328,
+  "passed": 328,
+  "failed": 0,
+  "failure_details": [],
+  "tables_read": 87,
+  "figures_decoded": 33,
+  "submission_documents": 3,
+  "reviewer_concerns": 23,
+  "visual_inspection": "See visual_review.json and rendered submission PDFs; numerical parsing alone is not layout verification.",
+  "scientific_scope": "Recorded visual categories; chemistry gaps are answered by explicit limitations, not invented experiments."
+}
+Verified: original data counts, nine configurations, and selected model; reviewer_training: complete training OOF coverage, group separation and metrics from saved predictions; reviewer_group: complete training OOF coverage, group separation and metrics from saved predictions; OOF SHAP coverage, HLB counts and partial mass closure; numeric manuscript audit: 171/171 agree; source workbook figures: 60/60 agree; SHA-256 source/data/output manifest
+Complete. Results and reviewer evidence are available in the output directory.

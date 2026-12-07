@@ -1,0 +1,61 @@
+sheet,item,metric,workbook_value,computed_value,matches
+Fig 2,DecisionTree + scaling + SMOTE,accuracy_mean,0.9085,0.9085227272727272,True
+Fig 2,DecisionTree + scaling + SMOTE,accuracy_std,0.0479,0.0479301394402154,True
+Fig 2,"Baseline SVM-linear (no scaling, with SMOTE)",accuracy_mean,0.7504,0.7503787878787879,True
+Fig 2,"Baseline SVM-linear (no scaling, with SMOTE)",accuracy_std,0.0429,0.0428633257269933,True
+Fig 2,"Baseline SVM-linear (no scaling, no SMOTE)",accuracy_mean,0.7441,0.7441287878787879,True
+Fig 2,"Baseline SVM-linear (no scaling, no SMOTE)",accuracy_std,0.0782,0.078182084287191,True
+Fig 2,SVM-linear + scaling + SMOTE,accuracy_mean,0.7259,0.7259469696969696,True
+Fig 2,SVM-linear + scaling + SMOTE,accuracy_std,0.076,0.0760045689536921,True
+Fig 2,KNN + scaling + SMOTE,accuracy_mean,0.7256,0.7255681818181817,True
+Fig 2,KNN + scaling + SMOTE,accuracy_std,0.0774,0.0773518330234292,True
+Fig 2,SVM-poly + scaling + SMOTE,accuracy_mean,0.7197,0.7196969696969696,True
+Fig 2,SVM-poly + scaling + SMOTE,accuracy_std,0.0485,0.0485085169502488,True
+Fig 2,SVM-rbf + scaling + SMOTE,accuracy_mean,0.714,0.7140151515151515,True
+Fig 2,SVM-rbf + scaling + SMOTE,accuracy_std,0.0677,0.0676801832772941,True
+Fig 2,GaussianNB + scaling + SMOTE,accuracy_mean,0.6835,0.6835227272727272,True
+Fig 2,GaussianNB + scaling + SMOTE,accuracy_std,0.0707,0.070663231584607,True
+Fig 2,SVM-sigmoid + scaling + SMOTE,accuracy_mean,0.6712,0.6712121212121211,True
+Fig 2,SVM-sigmoid + scaling + SMOTE,accuracy_std,0.1065,0.1065465060106009,True
+Fig 4,feature_importance_mutual_information.csv: Surfactant (HLB),score,0.510298194586158,0.510298194586158,True
+Fig 4,feature_importance_mutual_information.csv: Co-Surfactant (Ratio),score,0.379027062931786,0.379027062931786,True
+Fig 4,feature_importance_mutual_information.csv: Surfactant Amount (g),score,0.334684210586899,0.3346842105868994,True
+Fig 4,feature_importance_mutual_information.csv: Oil Amount (g),score,0.246737855950167,0.2467378559501678,True
+Fig 4,feature_importance_mutual_information.csv: Water Phase Amount (g),score,0.228267901352935,0.2282679013529354,True
+Fig 4,feature_importance_mutual_information.csv: Oil (mPa.s),score,0.1951363739374,0.1951363739374003,True
+Fig 4,feature_importance_mutual_information.csv: Water-phase potential (V),score,0.114051060999161,0.1140510609991616,True
+Fig 4,feature_importance_linearsvc_l1.csv: Co-Surfactant (Ratio),score,0.813823689470302,0.8138236894703024,True
+Fig 4,feature_importance_linearsvc_l1.csv: Surfactant Amount (g),score,0.414479224761249,0.4144792247612499,True
+Fig 4,feature_importance_linearsvc_l1.csv: Surfactant (HLB),score,0.348811871196411,0.3488118711964119,True
+Fig 4,feature_importance_linearsvc_l1.csv: Oil (mPa.s),score,0.279078175688778,0.2790781756887781,True
+Fig 4,feature_importance_linearsvc_l1.csv: Water-phase potential (V),score,0.234808249763582,0.2348082497635822,True
+Fig 4,feature_importance_linearsvc_l1.csv: Water Phase Amount (g),score,0.058143952867704,0.058143952867704,True
+Fig 4,feature_importance_linearsvc_l1.csv: Oil Amount (g),score,0.0379805755575599,0.0379805755575599,True
+Fig 4,feature_importance_linearsvc_l2.csv: Co-Surfactant (Ratio),score,0.826871080966983,0.8268710809669834,True
+Fig 4,feature_importance_linearsvc_l2.csv: Surfactant Amount (g),score,0.437382052029053,0.4373820520290538,True
+Fig 4,feature_importance_linearsvc_l2.csv: Surfactant (HLB),score,0.355939991430907,0.355939991430907,True
+Fig 4,feature_importance_linearsvc_l2.csv: Oil (mPa.s),score,0.290408935992337,0.2904089359923372,True
+Fig 4,feature_importance_linearsvc_l2.csv: Water-phase potential (V),score,0.241745130791598,0.2417451307915988,True
+Fig 4,feature_importance_linearsvc_l2.csv: Water Phase Amount (g),score,0.062730940147868,0.062730940147868,True
+Fig 4,feature_importance_linearsvc_l2.csv: Oil Amount (g),score,0.0423747087390101,0.0423747087390101,True
+Fig 4,feature_importance_shap_rank_1_decisiontree_plus_scaling_plus_smote.csv: Surfactant (HLB),score,0.202284220274109,0.2022842202741093,True
+Fig 4,feature_importance_shap_rank_1_decisiontree_plus_scaling_plus_smote.csv: Co-Surfactant (Ratio),score,0.188847616731903,0.1888476167319032,True
+Fig 4,feature_importance_shap_rank_1_decisiontree_plus_scaling_plus_smote.csv: Oil (mPa.s),score,0.0809365866733101,0.0809365866733101,True
+Fig 4,feature_importance_shap_rank_1_decisiontree_plus_scaling_plus_smote.csv: Water-phase potential (V),score,0.0638808664023481,0.0638808664023481,True
+Fig 4,feature_importance_shap_rank_1_decisiontree_plus_scaling_plus_smote.csv: Surfactant Amount (g),score,0.0128075825339462,0.0128075825339462,True
+Fig 4,feature_importance_shap_rank_1_decisiontree_plus_scaling_plus_smote.csv: Oil Amount (g),score,0.00279333196581933,0.0027933319658193,True
+Fig 4,feature_importance_shap_rank_1_decisiontree_plus_scaling_plus_smote.csv: Water Phase Amount (g),score,0.0,0.0,True
+Fig 4,feature_importance_shap_rank_2_baseline_svm_linear_no_scaling_with_smote.csv: Surfactant (HLB),score,0.161550227809178,0.1615502278091786,True
+Fig 4,feature_importance_shap_rank_2_baseline_svm_linear_no_scaling_with_smote.csv: Co-Surfactant (Ratio),score,0.0988043272638738,0.0988043272638738,True
+Fig 4,feature_importance_shap_rank_2_baseline_svm_linear_no_scaling_with_smote.csv: Water-phase potential (V),score,0.0688060879983048,0.0688060879983048,True
+Fig 4,feature_importance_shap_rank_2_baseline_svm_linear_no_scaling_with_smote.csv: Oil (mPa.s),score,0.0487216096210164,0.0487216096210164,True
+Fig 4,feature_importance_shap_rank_2_baseline_svm_linear_no_scaling_with_smote.csv: Oil Amount (g),score,0.0211066044110234,0.0211066044110234,True
+Fig 4,feature_importance_shap_rank_2_baseline_svm_linear_no_scaling_with_smote.csv: Surfactant Amount (g),score,0.0166612507476779,0.0166612507476779,True
+Fig 4,feature_importance_shap_rank_2_baseline_svm_linear_no_scaling_with_smote.csv: Water Phase Amount (g),score,0.00111221307283174,0.0011122130728317,True
+Fig 4,feature_importance_shap_rank_3_baseline_svm_linear_no_scaling_no_smote.csv: Surfactant (HLB),score,0.110854543170711,0.1108545431707112,True
+Fig 4,feature_importance_shap_rank_3_baseline_svm_linear_no_scaling_no_smote.csv: Co-Surfactant (Ratio),score,0.0925141989057681,0.0925141989057681,True
+Fig 4,feature_importance_shap_rank_3_baseline_svm_linear_no_scaling_no_smote.csv: Oil (mPa.s),score,0.0629014161781487,0.0629014161781487,True
+Fig 4,feature_importance_shap_rank_3_baseline_svm_linear_no_scaling_no_smote.csv: Water-phase potential (V),score,0.0389662792403229,0.0389662792403229,True
+Fig 4,feature_importance_shap_rank_3_baseline_svm_linear_no_scaling_no_smote.csv: Surfactant Amount (g),score,0.0250889402169944,0.0250889402169944,True
+Fig 4,feature_importance_shap_rank_3_baseline_svm_linear_no_scaling_no_smote.csv: Oil Amount (g),score,0.0129023883507375,0.0129023883507375,True
+Fig 4,feature_importance_shap_rank_3_baseline_svm_linear_no_scaling_no_smote.csv: Water Phase Amount (g),score,0.00144123993405686,0.0014412399340568,True

@@ -1,0 +1,13 @@
+{
+  "status": "passed",
+  "checks": [
+    "original data counts, nine configurations, and selected model",
+    "reviewer_training: complete training OOF coverage, group separation and metrics from saved predictions",
+    "reviewer_group: complete training OOF coverage, group separation and metrics from saved predictions",
+    "OOF SHAP coverage, HLB counts and partial mass closure",
+    "numeric manuscript audit: 171/171 agree",
+    "source workbook figures: 60/60 agree",
+    "SHA-256 source/data/output manifest"
+  ],
+  "manuscript_audit": true
+}

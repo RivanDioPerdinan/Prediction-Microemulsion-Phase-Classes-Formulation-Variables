@@ -1,0 +1,9 @@
+{
+  "reference_source": "JADS_1703_Revised_Manuscript_Highlighted.docx",
+  "reference_sha256": "a32ebfcef9af6e7845126cb3b23354a7ce0178e0a838fc0ded301c34045be828",
+  "checked_numeric_claims": 171,
+  "matching_claims": 171,
+  "mismatching_claims": 0,
+  "all_claims_match": true,
+  "mismatch_details": []
+}

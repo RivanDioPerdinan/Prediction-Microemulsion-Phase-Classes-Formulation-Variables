@@ -1,0 +1,13 @@
+{
+  "status": "passed",
+  "checks": 405,
+  "passed": 405,
+  "failed": 0,
+  "failure_details": [],
+  "tables_read": 87,
+  "figures_decoded": 33,
+  "submission_documents": 3,
+  "reviewer_concerns": 23,
+  "visual_inspection": "See visual_review.json and rendered submission PDFs; numerical parsing alone is not layout verification.",
+  "scientific_scope": "Recorded visual categories; chemistry gaps are answered by explicit limitations, not invented experiments."
+}
